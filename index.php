@@ -29,7 +29,7 @@ if (file_exists(SETTINGS_FILE)) {
 
 	// is it an other month?
 	if (isset($settings->month) && !empty($settings->month) && $settings->month > 1 && $settings->month <= 12) { define('MONTH', date('m', mktime(0, 0, 0, $settings->month+0))); }
-	else { define('MONTH', 12); }
+	else { define('MONTH', 11); }
 	// is it an other begin day?
 	if (isset($settings->first_day) && !empty($settings->first_day) && $settings->first_day > 0 && $settings->first_day <= 31) { define('FIRST_DAY', date('d', mktime(0, 0, 0, MONTH, $settings->first_day))); }
 	else { define('FIRST_DAY', '01'); }
@@ -660,7 +660,7 @@ $authentificated = defined('PASSKEY') && isset($_SESSION['welcome']);
 				By <a href="https://github.com/jjmatthiesen" traget="_blanc">J.Matthiesen</a>,  based on the code from <a href="https://github.com/Devenet/AdventCalendar" class="tip" title="Advent Calendar is a light web application to show a picture per day before an event." rel="external">Nicolas Devenet</a>
 			</div>
 			<div class="notice">
-				Illustrations by <a href="https://www.etsy.com/de/shop/AIClipartCorner" target="_blanc" rel="external">AIClipartCorner</a> and  <a href="https://www.etsy.com/de/shop/MidodoArt" target="_blanc" rel="external">MidodoArt</a> .
+				Illustrations by <a href="https://www.etsy.com/de/shop/ClipartDreamscape" target="_blanc" rel="external">ClipartDreamscape</a> and  <a href="https://www.etsy.com/de/shop/MicClips" target="_blanc" rel="external">MicClips</a> .
 			</div>
 		</div>
 				</div>

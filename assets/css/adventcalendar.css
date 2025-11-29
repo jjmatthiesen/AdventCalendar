@@ -10,35 +10,35 @@
 }
 
 .snow.s1 {
-  height: 6px;
-  left: 91vw;
-  opacity: 0.7;
-  width: 2px;
-  animation: letItSnow 12.2s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
-  -webkit-animation: letItSnow 12.2s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
-  -moz-animation: letItSnow 12.2s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
-  -ms-animation: letItSnow 12.2s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
-  -o-animation: letItSnow 12.2s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
+  height: 9px;
+  left: 86vw;
+  opacity: 0.1;
+  width: 3px;
+  animation: letItSnow 11.2s 1.3333333333s linear infinite, shakeIt 4s 1.3333333333s linear infinite;
+  -webkit-animation: letItSnow 11.2s 1.3333333333s linear infinite, shakeIt 4s 1.3333333333s linear infinite;
+  -moz-animation: letItSnow 11.2s 1.3333333333s linear infinite, shakeIt 4s 1.3333333333s linear infinite;
+  -ms-animation: letItSnow 11.2s 1.3333333333s linear infinite, shakeIt 4s 1.3333333333s linear infinite;
+  -o-animation: letItSnow 11.2s 1.3333333333s linear infinite, shakeIt 4s 1.3333333333s linear infinite;
 }
 .snow.s1:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 3px;
 }
 .snow.s1:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 9px;
   position: absolute;
-  width: 2px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -46,35 +46,35 @@
 }
 
 .snow.s2 {
-  height: 9px;
-  left: 89vw;
+  height: 6px;
+  left: 59vw;
   opacity: 0.1;
-  width: 3px;
-  animation: letItSnow 12.2s 2s linear infinite, shakeIt 4s 2s linear infinite;
-  -webkit-animation: letItSnow 12.2s 2s linear infinite, shakeIt 4s 2s linear infinite;
-  -moz-animation: letItSnow 12.2s 2s linear infinite, shakeIt 4s 2s linear infinite;
-  -ms-animation: letItSnow 12.2s 2s linear infinite, shakeIt 4s 2s linear infinite;
-  -o-animation: letItSnow 12.2s 2s linear infinite, shakeIt 4s 2s linear infinite;
+  width: 2px;
+  animation: letItSnow 15.1666666667s 9.25s linear infinite, shakeIt 4s 9.25s linear infinite;
+  -webkit-animation: letItSnow 15.1666666667s 9.25s linear infinite, shakeIt 4s 9.25s linear infinite;
+  -moz-animation: letItSnow 15.1666666667s 9.25s linear infinite, shakeIt 4s 9.25s linear infinite;
+  -ms-animation: letItSnow 15.1666666667s 9.25s linear infinite, shakeIt 4s 9.25s linear infinite;
+  -o-animation: letItSnow 15.1666666667s 9.25s linear infinite, shakeIt 4s 9.25s linear infinite;
 }
 .snow.s2:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 2px;
 }
 .snow.s2:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 6px;
   position: absolute;
-  width: 3px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -82,35 +82,35 @@
 }
 
 .snow.s3 {
-  height: 6px;
-  left: 75vw;
+  height: 9px;
+  left: 47vw;
   opacity: 0.1;
-  width: 2px;
-  animation: letItSnow 13.1666666667s 6s linear infinite, shakeIt 4s 6s linear infinite;
-  -webkit-animation: letItSnow 13.1666666667s 6s linear infinite, shakeIt 4s 6s linear infinite;
-  -moz-animation: letItSnow 13.1666666667s 6s linear infinite, shakeIt 4s 6s linear infinite;
-  -ms-animation: letItSnow 13.1666666667s 6s linear infinite, shakeIt 4s 6s linear infinite;
-  -o-animation: letItSnow 13.1666666667s 6s linear infinite, shakeIt 4s 6s linear infinite;
+  width: 3px;
+  animation: letItSnow 15.3333333333s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
+  -webkit-animation: letItSnow 15.3333333333s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
+  -moz-animation: letItSnow 15.3333333333s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
+  -ms-animation: letItSnow 15.3333333333s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
+  -o-animation: letItSnow 15.3333333333s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
 }
 .snow.s3:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 3px;
 }
 .snow.s3:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 9px;
   position: absolute;
-  width: 2px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -118,35 +118,35 @@
 }
 
 .snow.s4 {
-  height: 15px;
-  left: 23vw;
-  opacity: 0.4;
-  width: 5px;
-  animation: letItSnow 16s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
-  -webkit-animation: letItSnow 16s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
-  -moz-animation: letItSnow 16s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
-  -ms-animation: letItSnow 16s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
-  -o-animation: letItSnow 16s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
+  height: 9px;
+  left: 1vw;
+  opacity: 0.5;
+  width: 3px;
+  animation: letItSnow 13.1666666667s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
+  -webkit-animation: letItSnow 13.1666666667s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
+  -moz-animation: letItSnow 13.1666666667s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
+  -ms-animation: letItSnow 13.1666666667s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
+  -o-animation: letItSnow 13.1666666667s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
 }
 .snow.s4:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 3px;
 }
 .snow.s4:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 9px;
   position: absolute;
-  width: 5px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -155,14 +155,14 @@
 
 .snow.s5 {
   height: 15px;
-  left: 49vw;
-  opacity: 0.3;
+  left: 64vw;
+  opacity: 0.5;
   width: 5px;
-  animation: letItSnow 14.3333333333s 6.3333333333s linear infinite, shakeIt 4s 6.3333333333s linear infinite;
-  -webkit-animation: letItSnow 14.3333333333s 6.3333333333s linear infinite, shakeIt 4s 6.3333333333s linear infinite;
-  -moz-animation: letItSnow 14.3333333333s 6.3333333333s linear infinite, shakeIt 4s 6.3333333333s linear infinite;
-  -ms-animation: letItSnow 14.3333333333s 6.3333333333s linear infinite, shakeIt 4s 6.3333333333s linear infinite;
-  -o-animation: letItSnow 14.3333333333s 6.3333333333s linear infinite, shakeIt 4s 6.3333333333s linear infinite;
+  animation: letItSnow 15.3333333333s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
+  -webkit-animation: letItSnow 15.3333333333s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
+  -moz-animation: letItSnow 15.3333333333s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
+  -ms-animation: letItSnow 15.3333333333s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
+  -o-animation: letItSnow 15.3333333333s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
 }
 .snow.s5:after {
   background-color: var(--white);
@@ -190,35 +190,35 @@
 }
 
 .snow.s6 {
-  height: 15px;
-  left: 50vw;
-  opacity: 0.5;
-  width: 5px;
-  animation: letItSnow 12.2s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
-  -webkit-animation: letItSnow 12.2s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
-  -moz-animation: letItSnow 12.2s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
-  -ms-animation: letItSnow 12.2s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
-  -o-animation: letItSnow 12.2s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
+  height: 6px;
+  left: 89vw;
+  opacity: 0.2;
+  width: 2px;
+  animation: letItSnow 13.1428571429s 7.2s linear infinite, shakeIt 4s 7.2s linear infinite;
+  -webkit-animation: letItSnow 13.1428571429s 7.2s linear infinite, shakeIt 4s 7.2s linear infinite;
+  -moz-animation: letItSnow 13.1428571429s 7.2s linear infinite, shakeIt 4s 7.2s linear infinite;
+  -ms-animation: letItSnow 13.1428571429s 7.2s linear infinite, shakeIt 4s 7.2s linear infinite;
+  -o-animation: letItSnow 13.1428571429s 7.2s linear infinite, shakeIt 4s 7.2s linear infinite;
 }
 .snow.s6:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 2px;
 }
 .snow.s6:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 6px;
   position: absolute;
-  width: 5px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -227,14 +227,14 @@
 
 .snow.s7 {
   height: 6px;
-  left: 15vw;
-  opacity: 0.3;
+  left: 62vw;
+  opacity: 0.2;
   width: 2px;
-  animation: letItSnow 13.2s 9.2s linear infinite, shakeIt 4s 9.2s linear infinite;
-  -webkit-animation: letItSnow 13.2s 9.2s linear infinite, shakeIt 4s 9.2s linear infinite;
-  -moz-animation: letItSnow 13.2s 9.2s linear infinite, shakeIt 4s 9.2s linear infinite;
-  -ms-animation: letItSnow 13.2s 9.2s linear infinite, shakeIt 4s 9.2s linear infinite;
-  -o-animation: letItSnow 13.2s 9.2s linear infinite, shakeIt 4s 9.2s linear infinite;
+  animation: letItSnow 13.2s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
+  -webkit-animation: letItSnow 13.2s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
+  -moz-animation: letItSnow 13.2s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
+  -ms-animation: letItSnow 13.2s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
+  -o-animation: letItSnow 13.2s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
 }
 .snow.s7:after {
   background-color: var(--white);
@@ -262,35 +262,35 @@
 }
 
 .snow.s8 {
-  height: 9px;
-  left: 3vw;
+  height: 15px;
+  left: 50vw;
   opacity: 0.2;
-  width: 3px;
-  animation: letItSnow 11.2s 5.25s linear infinite, shakeIt 4s 5.25s linear infinite;
-  -webkit-animation: letItSnow 11.2s 5.25s linear infinite, shakeIt 4s 5.25s linear infinite;
-  -moz-animation: letItSnow 11.2s 5.25s linear infinite, shakeIt 4s 5.25s linear infinite;
-  -ms-animation: letItSnow 11.2s 5.25s linear infinite, shakeIt 4s 5.25s linear infinite;
-  -o-animation: letItSnow 11.2s 5.25s linear infinite, shakeIt 4s 5.25s linear infinite;
+  width: 5px;
+  animation: letItSnow 12.1666666667s 1.3333333333s linear infinite, shakeIt 4s 1.3333333333s linear infinite;
+  -webkit-animation: letItSnow 12.1666666667s 1.3333333333s linear infinite, shakeIt 4s 1.3333333333s linear infinite;
+  -moz-animation: letItSnow 12.1666666667s 1.3333333333s linear infinite, shakeIt 4s 1.3333333333s linear infinite;
+  -ms-animation: letItSnow 12.1666666667s 1.3333333333s linear infinite, shakeIt 4s 1.3333333333s linear infinite;
+  -o-animation: letItSnow 12.1666666667s 1.3333333333s linear infinite, shakeIt 4s 1.3333333333s linear infinite;
 }
 .snow.s8:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 5px;
 }
 .snow.s8:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 15px;
   position: absolute;
-  width: 3px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -298,35 +298,35 @@
 }
 
 .snow.s9 {
-  height: 12px;
-  left: 5vw;
-  opacity: 0.1;
-  width: 4px;
-  animation: letItSnow 12.1666666667s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -webkit-animation: letItSnow 12.1666666667s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -moz-animation: letItSnow 12.1666666667s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -ms-animation: letItSnow 12.1666666667s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -o-animation: letItSnow 12.1666666667s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  height: 6px;
+  left: 38vw;
+  opacity: 0.4;
+  width: 2px;
+  animation: letItSnow 12.2s 11.3333333333s linear infinite, shakeIt 4s 11.3333333333s linear infinite;
+  -webkit-animation: letItSnow 12.2s 11.3333333333s linear infinite, shakeIt 4s 11.3333333333s linear infinite;
+  -moz-animation: letItSnow 12.2s 11.3333333333s linear infinite, shakeIt 4s 11.3333333333s linear infinite;
+  -ms-animation: letItSnow 12.2s 11.3333333333s linear infinite, shakeIt 4s 11.3333333333s linear infinite;
+  -o-animation: letItSnow 12.2s 11.3333333333s linear infinite, shakeIt 4s 11.3333333333s linear infinite;
 }
 .snow.s9:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 4px;
+  width: 2px;
 }
 .snow.s9:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 6px;
   position: absolute;
-  width: 4px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -334,35 +334,35 @@
 }
 
 .snow.s10 {
-  height: 15px;
-  left: 98vw;
-  opacity: 0.1;
-  width: 5px;
-  animation: letItSnow 15.1666666667s 11.5s linear infinite, shakeIt 4s 11.5s linear infinite;
-  -webkit-animation: letItSnow 15.1666666667s 11.5s linear infinite, shakeIt 4s 11.5s linear infinite;
-  -moz-animation: letItSnow 15.1666666667s 11.5s linear infinite, shakeIt 4s 11.5s linear infinite;
-  -ms-animation: letItSnow 15.1666666667s 11.5s linear infinite, shakeIt 4s 11.5s linear infinite;
-  -o-animation: letItSnow 15.1666666667s 11.5s linear infinite, shakeIt 4s 11.5s linear infinite;
+  height: 9px;
+  left: 94vw;
+  opacity: 0.7;
+  width: 3px;
+  animation: letItSnow 13.25s 10.5s linear infinite, shakeIt 4s 10.5s linear infinite;
+  -webkit-animation: letItSnow 13.25s 10.5s linear infinite, shakeIt 4s 10.5s linear infinite;
+  -moz-animation: letItSnow 13.25s 10.5s linear infinite, shakeIt 4s 10.5s linear infinite;
+  -ms-animation: letItSnow 13.25s 10.5s linear infinite, shakeIt 4s 10.5s linear infinite;
+  -o-animation: letItSnow 13.25s 10.5s linear infinite, shakeIt 4s 10.5s linear infinite;
 }
 .snow.s10:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 3px;
 }
 .snow.s10:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 9px;
   position: absolute;
-  width: 5px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -370,35 +370,35 @@
 }
 
 .snow.s11 {
-  height: 9px;
-  left: 83vw;
-  opacity: 0.5;
-  width: 3px;
-  animation: letItSnow 12.2s 11.5s linear infinite, shakeIt 4s 11.5s linear infinite;
-  -webkit-animation: letItSnow 12.2s 11.5s linear infinite, shakeIt 4s 11.5s linear infinite;
-  -moz-animation: letItSnow 12.2s 11.5s linear infinite, shakeIt 4s 11.5s linear infinite;
-  -ms-animation: letItSnow 12.2s 11.5s linear infinite, shakeIt 4s 11.5s linear infinite;
-  -o-animation: letItSnow 12.2s 11.5s linear infinite, shakeIt 4s 11.5s linear infinite;
+  height: 6px;
+  left: 90vw;
+  opacity: 0.4;
+  width: 2px;
+  animation: letItSnow 15.1428571429s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -webkit-animation: letItSnow 15.1428571429s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -moz-animation: letItSnow 15.1428571429s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -ms-animation: letItSnow 15.1428571429s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -o-animation: letItSnow 15.1428571429s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
 }
 .snow.s11:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 2px;
 }
 .snow.s11:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 6px;
   position: absolute;
-  width: 3px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -406,35 +406,35 @@
 }
 
 .snow.s12 {
-  height: 15px;
-  left: 11vw;
-  opacity: 0.6;
-  width: 5px;
-  animation: letItSnow 14.3333333333s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
-  -webkit-animation: letItSnow 14.3333333333s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
-  -moz-animation: letItSnow 14.3333333333s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
-  -ms-animation: letItSnow 14.3333333333s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
-  -o-animation: letItSnow 14.3333333333s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
+  height: 12px;
+  left: 66vw;
+  opacity: 0.4;
+  width: 4px;
+  animation: letItSnow 12.1666666667s 8s linear infinite, shakeIt 4s 8s linear infinite;
+  -webkit-animation: letItSnow 12.1666666667s 8s linear infinite, shakeIt 4s 8s linear infinite;
+  -moz-animation: letItSnow 12.1666666667s 8s linear infinite, shakeIt 4s 8s linear infinite;
+  -ms-animation: letItSnow 12.1666666667s 8s linear infinite, shakeIt 4s 8s linear infinite;
+  -o-animation: letItSnow 12.1666666667s 8s linear infinite, shakeIt 4s 8s linear infinite;
 }
 .snow.s12:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 12px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 4px;
 }
 .snow.s12:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 12px;
   position: absolute;
-  width: 5px;
+  width: 4px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -443,14 +443,14 @@
 
 .snow.s13 {
   height: 9px;
-  left: 96vw;
-  opacity: 0.6;
+  left: 50vw;
+  opacity: 0.5;
   width: 3px;
-  animation: letItSnow 15.1428571429s 6.2s linear infinite, shakeIt 4s 6.2s linear infinite;
-  -webkit-animation: letItSnow 15.1428571429s 6.2s linear infinite, shakeIt 4s 6.2s linear infinite;
-  -moz-animation: letItSnow 15.1428571429s 6.2s linear infinite, shakeIt 4s 6.2s linear infinite;
-  -ms-animation: letItSnow 15.1428571429s 6.2s linear infinite, shakeIt 4s 6.2s linear infinite;
-  -o-animation: letItSnow 15.1428571429s 6.2s linear infinite, shakeIt 4s 6.2s linear infinite;
+  animation: letItSnow 15.3333333333s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
+  -webkit-animation: letItSnow 15.3333333333s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
+  -moz-animation: letItSnow 15.3333333333s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
+  -ms-animation: letItSnow 15.3333333333s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
+  -o-animation: letItSnow 15.3333333333s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
 }
 .snow.s13:after {
   background-color: var(--white);
@@ -478,35 +478,35 @@
 }
 
 .snow.s14 {
-  height: 9px;
-  left: 91vw;
-  opacity: 0.4;
-  width: 3px;
-  animation: letItSnow 12.1428571429s 7.5s linear infinite, shakeIt 4s 7.5s linear infinite;
-  -webkit-animation: letItSnow 12.1428571429s 7.5s linear infinite, shakeIt 4s 7.5s linear infinite;
-  -moz-animation: letItSnow 12.1428571429s 7.5s linear infinite, shakeIt 4s 7.5s linear infinite;
-  -ms-animation: letItSnow 12.1428571429s 7.5s linear infinite, shakeIt 4s 7.5s linear infinite;
-  -o-animation: letItSnow 12.1428571429s 7.5s linear infinite, shakeIt 4s 7.5s linear infinite;
+  height: 15px;
+  left: 93vw;
+  opacity: 0.6;
+  width: 5px;
+  animation: letItSnow 11.1666666667s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
+  -webkit-animation: letItSnow 11.1666666667s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
+  -moz-animation: letItSnow 11.1666666667s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
+  -ms-animation: letItSnow 11.1666666667s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
+  -o-animation: letItSnow 11.1666666667s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
 }
 .snow.s14:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 5px;
 }
 .snow.s14:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 15px;
   position: absolute;
-  width: 3px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -514,35 +514,35 @@
 }
 
 .snow.s15 {
-  height: 12px;
-  left: 31vw;
-  opacity: 0.1;
-  width: 4px;
-  animation: letItSnow 14.3333333333s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
-  -webkit-animation: letItSnow 14.3333333333s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
-  -moz-animation: letItSnow 14.3333333333s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
-  -ms-animation: letItSnow 14.3333333333s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
-  -o-animation: letItSnow 14.3333333333s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
+  height: 15px;
+  left: 24vw;
+  opacity: 0.5;
+  width: 5px;
+  animation: letItSnow 15.3333333333s 1.3333333333s linear infinite, shakeIt 4s 1.3333333333s linear infinite;
+  -webkit-animation: letItSnow 15.3333333333s 1.3333333333s linear infinite, shakeIt 4s 1.3333333333s linear infinite;
+  -moz-animation: letItSnow 15.3333333333s 1.3333333333s linear infinite, shakeIt 4s 1.3333333333s linear infinite;
+  -ms-animation: letItSnow 15.3333333333s 1.3333333333s linear infinite, shakeIt 4s 1.3333333333s linear infinite;
+  -o-animation: letItSnow 15.3333333333s 1.3333333333s linear infinite, shakeIt 4s 1.3333333333s linear infinite;
 }
 .snow.s15:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 4px;
+  width: 5px;
 }
 .snow.s15:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 15px;
   position: absolute;
-  width: 4px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -550,35 +550,35 @@
 }
 
 .snow.s16 {
-  height: 6px;
-  left: 27vw;
-  opacity: 0.4;
-  width: 2px;
-  animation: letItSnow 14.1428571429s 12.5s linear infinite, shakeIt 4s 12.5s linear infinite;
-  -webkit-animation: letItSnow 14.1428571429s 12.5s linear infinite, shakeIt 4s 12.5s linear infinite;
-  -moz-animation: letItSnow 14.1428571429s 12.5s linear infinite, shakeIt 4s 12.5s linear infinite;
-  -ms-animation: letItSnow 14.1428571429s 12.5s linear infinite, shakeIt 4s 12.5s linear infinite;
-  -o-animation: letItSnow 14.1428571429s 12.5s linear infinite, shakeIt 4s 12.5s linear infinite;
+  height: 9px;
+  left: 9vw;
+  opacity: 0.2;
+  width: 3px;
+  animation: letItSnow 13.2s 3.5s linear infinite, shakeIt 4s 3.5s linear infinite;
+  -webkit-animation: letItSnow 13.2s 3.5s linear infinite, shakeIt 4s 3.5s linear infinite;
+  -moz-animation: letItSnow 13.2s 3.5s linear infinite, shakeIt 4s 3.5s linear infinite;
+  -ms-animation: letItSnow 13.2s 3.5s linear infinite, shakeIt 4s 3.5s linear infinite;
+  -o-animation: letItSnow 13.2s 3.5s linear infinite, shakeIt 4s 3.5s linear infinite;
 }
 .snow.s16:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 3px;
 }
 .snow.s16:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 9px;
   position: absolute;
-  width: 2px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -586,35 +586,35 @@
 }
 
 .snow.s17 {
-  height: 15px;
-  left: 30vw;
-  opacity: 0.2;
-  width: 5px;
-  animation: letItSnow 11.3333333333s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
-  -webkit-animation: letItSnow 11.3333333333s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
-  -moz-animation: letItSnow 11.3333333333s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
-  -ms-animation: letItSnow 11.3333333333s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
-  -o-animation: letItSnow 11.3333333333s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
+  height: 6px;
+  left: 7vw;
+  opacity: 0.5;
+  width: 2px;
+  animation: letItSnow 12s 9.25s linear infinite, shakeIt 4s 9.25s linear infinite;
+  -webkit-animation: letItSnow 12s 9.25s linear infinite, shakeIt 4s 9.25s linear infinite;
+  -moz-animation: letItSnow 12s 9.25s linear infinite, shakeIt 4s 9.25s linear infinite;
+  -ms-animation: letItSnow 12s 9.25s linear infinite, shakeIt 4s 9.25s linear infinite;
+  -o-animation: letItSnow 12s 9.25s linear infinite, shakeIt 4s 9.25s linear infinite;
 }
 .snow.s17:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 2px;
 }
 .snow.s17:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 6px;
   position: absolute;
-  width: 5px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -623,14 +623,14 @@
 
 .snow.s18 {
   height: 6px;
-  left: 55vw;
-  opacity: 0.6;
+  left: 12vw;
+  opacity: 0.3;
   width: 2px;
-  animation: letItSnow 13.1666666667s 6.3333333333s linear infinite, shakeIt 4s 6.3333333333s linear infinite;
-  -webkit-animation: letItSnow 13.1666666667s 6.3333333333s linear infinite, shakeIt 4s 6.3333333333s linear infinite;
-  -moz-animation: letItSnow 13.1666666667s 6.3333333333s linear infinite, shakeIt 4s 6.3333333333s linear infinite;
-  -ms-animation: letItSnow 13.1666666667s 6.3333333333s linear infinite, shakeIt 4s 6.3333333333s linear infinite;
-  -o-animation: letItSnow 13.1666666667s 6.3333333333s linear infinite, shakeIt 4s 6.3333333333s linear infinite;
+  animation: letItSnow 12.1666666667s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
+  -webkit-animation: letItSnow 12.1666666667s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
+  -moz-animation: letItSnow 12.1666666667s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
+  -ms-animation: letItSnow 12.1666666667s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
+  -o-animation: letItSnow 12.1666666667s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
 }
 .snow.s18:after {
   background-color: var(--white);
@@ -658,35 +658,35 @@
 }
 
 .snow.s19 {
-  height: 6px;
-  left: 24vw;
-  opacity: 0.2;
-  width: 2px;
-  animation: letItSnow 12.1666666667s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
-  -webkit-animation: letItSnow 12.1666666667s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
-  -moz-animation: letItSnow 12.1666666667s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
-  -ms-animation: letItSnow 12.1666666667s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
-  -o-animation: letItSnow 12.1666666667s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
+  height: 9px;
+  left: 38vw;
+  opacity: 0.5;
+  width: 3px;
+  animation: letItSnow 15s 3.5s linear infinite, shakeIt 4s 3.5s linear infinite;
+  -webkit-animation: letItSnow 15s 3.5s linear infinite, shakeIt 4s 3.5s linear infinite;
+  -moz-animation: letItSnow 15s 3.5s linear infinite, shakeIt 4s 3.5s linear infinite;
+  -ms-animation: letItSnow 15s 3.5s linear infinite, shakeIt 4s 3.5s linear infinite;
+  -o-animation: letItSnow 15s 3.5s linear infinite, shakeIt 4s 3.5s linear infinite;
 }
 .snow.s19:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 3px;
 }
 .snow.s19:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 9px;
   position: absolute;
-  width: 2px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -695,14 +695,14 @@
 
 .snow.s20 {
   height: 12px;
-  left: 39vw;
-  opacity: 0.7;
+  left: 76vw;
+  opacity: 0.2;
   width: 4px;
-  animation: letItSnow 12.3333333333s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
-  -webkit-animation: letItSnow 12.3333333333s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
-  -moz-animation: letItSnow 12.3333333333s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
-  -ms-animation: letItSnow 12.3333333333s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
-  -o-animation: letItSnow 12.3333333333s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  animation: letItSnow 16s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
+  -webkit-animation: letItSnow 16s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
+  -moz-animation: letItSnow 16s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
+  -ms-animation: letItSnow 16s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
+  -o-animation: letItSnow 16s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
 }
 .snow.s20:after {
   background-color: var(--white);
@@ -730,35 +730,35 @@
 }
 
 .snow.s21 {
-  height: 15px;
-  left: 9vw;
+  height: 6px;
+  left: 6vw;
   opacity: 0.6;
-  width: 5px;
-  animation: letItSnow 16s 5s linear infinite, shakeIt 4s 5s linear infinite;
-  -webkit-animation: letItSnow 16s 5s linear infinite, shakeIt 4s 5s linear infinite;
-  -moz-animation: letItSnow 16s 5s linear infinite, shakeIt 4s 5s linear infinite;
-  -ms-animation: letItSnow 16s 5s linear infinite, shakeIt 4s 5s linear infinite;
-  -o-animation: letItSnow 16s 5s linear infinite, shakeIt 4s 5s linear infinite;
+  width: 2px;
+  animation: letItSnow 15s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
+  -webkit-animation: letItSnow 15s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
+  -moz-animation: letItSnow 15s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
+  -ms-animation: letItSnow 15s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
+  -o-animation: letItSnow 15s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
 }
 .snow.s21:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 2px;
 }
 .snow.s21:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 6px;
   position: absolute;
-  width: 5px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -766,35 +766,35 @@
 }
 
 .snow.s22 {
-  height: 9px;
-  left: 20vw;
-  opacity: 0.6;
-  width: 3px;
-  animation: letItSnow 13.2s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -webkit-animation: letItSnow 13.2s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -moz-animation: letItSnow 13.2s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -ms-animation: letItSnow 13.2s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -o-animation: letItSnow 13.2s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  height: 6px;
+  left: 90vw;
+  opacity: 0.3;
+  width: 2px;
+  animation: letItSnow 12.3333333333s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
+  -webkit-animation: letItSnow 12.3333333333s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
+  -moz-animation: letItSnow 12.3333333333s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
+  -ms-animation: letItSnow 12.3333333333s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
+  -o-animation: letItSnow 12.3333333333s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
 }
 .snow.s22:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 2px;
 }
 .snow.s22:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 6px;
   position: absolute;
-  width: 3px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -802,35 +802,35 @@
 }
 
 .snow.s23 {
-  height: 9px;
-  left: 97vw;
-  opacity: 0.3;
-  width: 3px;
-  animation: letItSnow 15.3333333333s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
-  -webkit-animation: letItSnow 15.3333333333s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
-  -moz-animation: letItSnow 15.3333333333s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
-  -ms-animation: letItSnow 15.3333333333s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
-  -o-animation: letItSnow 15.3333333333s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
+  height: 6px;
+  left: 64vw;
+  opacity: 0.4;
+  width: 2px;
+  animation: letItSnow 12.1428571429s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
+  -webkit-animation: letItSnow 12.1428571429s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
+  -moz-animation: letItSnow 12.1428571429s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
+  -ms-animation: letItSnow 12.1428571429s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
+  -o-animation: letItSnow 12.1428571429s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
 }
 .snow.s23:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 2px;
 }
 .snow.s23:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 6px;
   position: absolute;
-  width: 3px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -839,14 +839,14 @@
 
 .snow.s24 {
   height: 6px;
-  left: 78vw;
-  opacity: 0.7;
+  left: 64vw;
+  opacity: 0.2;
   width: 2px;
-  animation: letItSnow 15.2s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
-  -webkit-animation: letItSnow 15.2s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
-  -moz-animation: letItSnow 15.2s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
-  -ms-animation: letItSnow 15.2s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
-  -o-animation: letItSnow 15.2s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
+  animation: letItSnow 13s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
+  -webkit-animation: letItSnow 13s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
+  -moz-animation: letItSnow 13s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
+  -ms-animation: letItSnow 13s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
+  -o-animation: letItSnow 13s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
 }
 .snow.s24:after {
   background-color: var(--white);
@@ -874,35 +874,35 @@
 }
 
 .snow.s25 {
-  height: 9px;
-  left: 92vw;
-  opacity: 0.2;
-  width: 3px;
-  animation: letItSnow 12.1666666667s 6.25s linear infinite, shakeIt 4s 6.25s linear infinite;
-  -webkit-animation: letItSnow 12.1666666667s 6.25s linear infinite, shakeIt 4s 6.25s linear infinite;
-  -moz-animation: letItSnow 12.1666666667s 6.25s linear infinite, shakeIt 4s 6.25s linear infinite;
-  -ms-animation: letItSnow 12.1666666667s 6.25s linear infinite, shakeIt 4s 6.25s linear infinite;
-  -o-animation: letItSnow 12.1666666667s 6.25s linear infinite, shakeIt 4s 6.25s linear infinite;
+  height: 15px;
+  left: 84vw;
+  opacity: 0.1;
+  width: 5px;
+  animation: letItSnow 15.25s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
+  -webkit-animation: letItSnow 15.25s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
+  -moz-animation: letItSnow 15.25s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
+  -ms-animation: letItSnow 15.25s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
+  -o-animation: letItSnow 15.25s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
 }
 .snow.s25:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 5px;
 }
 .snow.s25:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 15px;
   position: absolute;
-  width: 3px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -911,14 +911,14 @@
 
 .snow.s26 {
   height: 9px;
-  left: 77vw;
-  opacity: 0.4;
+  left: 42vw;
+  opacity: 0.5;
   width: 3px;
-  animation: letItSnow 15.2s 2.3333333333s linear infinite, shakeIt 4s 2.3333333333s linear infinite;
-  -webkit-animation: letItSnow 15.2s 2.3333333333s linear infinite, shakeIt 4s 2.3333333333s linear infinite;
-  -moz-animation: letItSnow 15.2s 2.3333333333s linear infinite, shakeIt 4s 2.3333333333s linear infinite;
-  -ms-animation: letItSnow 15.2s 2.3333333333s linear infinite, shakeIt 4s 2.3333333333s linear infinite;
-  -o-animation: letItSnow 15.2s 2.3333333333s linear infinite, shakeIt 4s 2.3333333333s linear infinite;
+  animation: letItSnow 14s 10s linear infinite, shakeIt 4s 10s linear infinite;
+  -webkit-animation: letItSnow 14s 10s linear infinite, shakeIt 4s 10s linear infinite;
+  -moz-animation: letItSnow 14s 10s linear infinite, shakeIt 4s 10s linear infinite;
+  -ms-animation: letItSnow 14s 10s linear infinite, shakeIt 4s 10s linear infinite;
+  -o-animation: letItSnow 14s 10s linear infinite, shakeIt 4s 10s linear infinite;
 }
 .snow.s26:after {
   background-color: var(--white);
@@ -946,35 +946,35 @@
 }
 
 .snow.s27 {
-  height: 6px;
-  left: 31vw;
-  opacity: 0.4;
-  width: 2px;
-  animation: letItSnow 14.1428571429s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -webkit-animation: letItSnow 14.1428571429s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -moz-animation: letItSnow 14.1428571429s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -ms-animation: letItSnow 14.1428571429s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -o-animation: letItSnow 14.1428571429s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
+  height: 15px;
+  left: 22vw;
+  opacity: 0.6;
+  width: 5px;
+  animation: letItSnow 15.2s 11s linear infinite, shakeIt 4s 11s linear infinite;
+  -webkit-animation: letItSnow 15.2s 11s linear infinite, shakeIt 4s 11s linear infinite;
+  -moz-animation: letItSnow 15.2s 11s linear infinite, shakeIt 4s 11s linear infinite;
+  -ms-animation: letItSnow 15.2s 11s linear infinite, shakeIt 4s 11s linear infinite;
+  -o-animation: letItSnow 15.2s 11s linear infinite, shakeIt 4s 11s linear infinite;
 }
 .snow.s27:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 5px;
 }
 .snow.s27:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 15px;
   position: absolute;
-  width: 2px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -982,35 +982,35 @@
 }
 
 .snow.s28 {
-  height: 9px;
-  left: 88vw;
-  opacity: 0.7;
-  width: 3px;
-  animation: letItSnow 11.1428571429s 3s linear infinite, shakeIt 4s 3s linear infinite;
-  -webkit-animation: letItSnow 11.1428571429s 3s linear infinite, shakeIt 4s 3s linear infinite;
-  -moz-animation: letItSnow 11.1428571429s 3s linear infinite, shakeIt 4s 3s linear infinite;
-  -ms-animation: letItSnow 11.1428571429s 3s linear infinite, shakeIt 4s 3s linear infinite;
-  -o-animation: letItSnow 11.1428571429s 3s linear infinite, shakeIt 4s 3s linear infinite;
+  height: 12px;
+  left: 15vw;
+  opacity: 0.4;
+  width: 4px;
+  animation: letItSnow 14.2s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
+  -webkit-animation: letItSnow 14.2s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
+  -moz-animation: letItSnow 14.2s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
+  -ms-animation: letItSnow 14.2s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
+  -o-animation: letItSnow 14.2s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
 }
 .snow.s28:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 12px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 4px;
 }
 .snow.s28:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 12px;
   position: absolute;
-  width: 3px;
+  width: 4px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1018,35 +1018,35 @@
 }
 
 .snow.s29 {
-  height: 12px;
-  left: 95vw;
-  opacity: 0.1;
-  width: 4px;
-  animation: letItSnow 11.5s 8s linear infinite, shakeIt 4s 8s linear infinite;
-  -webkit-animation: letItSnow 11.5s 8s linear infinite, shakeIt 4s 8s linear infinite;
-  -moz-animation: letItSnow 11.5s 8s linear infinite, shakeIt 4s 8s linear infinite;
-  -ms-animation: letItSnow 11.5s 8s linear infinite, shakeIt 4s 8s linear infinite;
-  -o-animation: letItSnow 11.5s 8s linear infinite, shakeIt 4s 8s linear infinite;
+  height: 9px;
+  left: 62vw;
+  opacity: 0.3;
+  width: 3px;
+  animation: letItSnow 12.3333333333s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
+  -webkit-animation: letItSnow 12.3333333333s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
+  -moz-animation: letItSnow 12.3333333333s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
+  -ms-animation: letItSnow 12.3333333333s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
+  -o-animation: letItSnow 12.3333333333s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
 }
 .snow.s29:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 4px;
+  width: 3px;
 }
 .snow.s29:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 9px;
   position: absolute;
-  width: 4px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1055,14 +1055,14 @@
 
 .snow.s30 {
   height: 9px;
-  left: 28vw;
+  left: 21vw;
   opacity: 0.7;
   width: 3px;
-  animation: letItSnow 11.2s 6.25s linear infinite, shakeIt 4s 6.25s linear infinite;
-  -webkit-animation: letItSnow 11.2s 6.25s linear infinite, shakeIt 4s 6.25s linear infinite;
-  -moz-animation: letItSnow 11.2s 6.25s linear infinite, shakeIt 4s 6.25s linear infinite;
-  -ms-animation: letItSnow 11.2s 6.25s linear infinite, shakeIt 4s 6.25s linear infinite;
-  -o-animation: letItSnow 11.2s 6.25s linear infinite, shakeIt 4s 6.25s linear infinite;
+  animation: letItSnow 15.2s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
+  -webkit-animation: letItSnow 15.2s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
+  -moz-animation: letItSnow 15.2s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
+  -ms-animation: letItSnow 15.2s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
+  -o-animation: letItSnow 15.2s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
 }
 .snow.s30:after {
   background-color: var(--white);
@@ -1090,35 +1090,35 @@
 }
 
 .snow.s31 {
-  height: 15px;
-  left: 79vw;
+  height: 6px;
+  left: 80vw;
   opacity: 0.7;
-  width: 5px;
-  animation: letItSnow 12.25s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
-  -webkit-animation: letItSnow 12.25s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
-  -moz-animation: letItSnow 12.25s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
-  -ms-animation: letItSnow 12.25s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
-  -o-animation: letItSnow 12.25s 11.25s linear infinite, shakeIt 4s 11.25s linear infinite;
+  width: 2px;
+  animation: letItSnow 13.2s 9.25s linear infinite, shakeIt 4s 9.25s linear infinite;
+  -webkit-animation: letItSnow 13.2s 9.25s linear infinite, shakeIt 4s 9.25s linear infinite;
+  -moz-animation: letItSnow 13.2s 9.25s linear infinite, shakeIt 4s 9.25s linear infinite;
+  -ms-animation: letItSnow 13.2s 9.25s linear infinite, shakeIt 4s 9.25s linear infinite;
+  -o-animation: letItSnow 13.2s 9.25s linear infinite, shakeIt 4s 9.25s linear infinite;
 }
 .snow.s31:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 2px;
 }
 .snow.s31:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 6px;
   position: absolute;
-  width: 5px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1126,35 +1126,35 @@
 }
 
 .snow.s32 {
-  height: 12px;
-  left: 9vw;
+  height: 6px;
+  left: 58vw;
   opacity: 0.7;
-  width: 4px;
-  animation: letItSnow 15.1428571429s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
-  -webkit-animation: letItSnow 15.1428571429s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
-  -moz-animation: letItSnow 15.1428571429s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
-  -ms-animation: letItSnow 15.1428571429s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
-  -o-animation: letItSnow 15.1428571429s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
+  width: 2px;
+  animation: letItSnow 11.2s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  -webkit-animation: letItSnow 11.2s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  -moz-animation: letItSnow 11.2s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  -ms-animation: letItSnow 11.2s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  -o-animation: letItSnow 11.2s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
 }
 .snow.s32:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 4px;
+  width: 2px;
 }
 .snow.s32:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 6px;
   position: absolute;
-  width: 4px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1162,35 +1162,35 @@
 }
 
 .snow.s33 {
-  height: 12px;
-  left: 89vw;
-  opacity: 0.4;
-  width: 4px;
-  animation: letItSnow 14.3333333333s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -webkit-animation: letItSnow 14.3333333333s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -moz-animation: letItSnow 14.3333333333s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -ms-animation: letItSnow 14.3333333333s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -o-animation: letItSnow 14.3333333333s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
+  height: 6px;
+  left: 18vw;
+  opacity: 0.5;
+  width: 2px;
+  animation: letItSnow 15.1428571429s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -webkit-animation: letItSnow 15.1428571429s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -moz-animation: letItSnow 15.1428571429s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -ms-animation: letItSnow 15.1428571429s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -o-animation: letItSnow 15.1428571429s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
 }
 .snow.s33:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 4px;
+  width: 2px;
 }
 .snow.s33:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 6px;
   position: absolute;
-  width: 4px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1198,35 +1198,35 @@
 }
 
 .snow.s34 {
-  height: 6px;
-  left: 12vw;
-  opacity: 0.7;
-  width: 2px;
-  animation: letItSnow 13s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
-  -webkit-animation: letItSnow 13s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
-  -moz-animation: letItSnow 13s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
-  -ms-animation: letItSnow 13s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
-  -o-animation: letItSnow 13s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
+  height: 15px;
+  left: 73vw;
+  opacity: 0.4;
+  width: 5px;
+  animation: letItSnow 14.2s 12.3333333333s linear infinite, shakeIt 4s 12.3333333333s linear infinite;
+  -webkit-animation: letItSnow 14.2s 12.3333333333s linear infinite, shakeIt 4s 12.3333333333s linear infinite;
+  -moz-animation: letItSnow 14.2s 12.3333333333s linear infinite, shakeIt 4s 12.3333333333s linear infinite;
+  -ms-animation: letItSnow 14.2s 12.3333333333s linear infinite, shakeIt 4s 12.3333333333s linear infinite;
+  -o-animation: letItSnow 14.2s 12.3333333333s linear infinite, shakeIt 4s 12.3333333333s linear infinite;
 }
 .snow.s34:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 5px;
 }
 .snow.s34:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 15px;
   position: absolute;
-  width: 2px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1234,35 +1234,35 @@
 }
 
 .snow.s35 {
-  height: 15px;
-  left: 47vw;
-  opacity: 0.4;
-  width: 5px;
-  animation: letItSnow 13.3333333333s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
-  -webkit-animation: letItSnow 13.3333333333s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
-  -moz-animation: letItSnow 13.3333333333s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
-  -ms-animation: letItSnow 13.3333333333s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
-  -o-animation: letItSnow 13.3333333333s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
+  height: 12px;
+  left: 68vw;
+  opacity: 0.5;
+  width: 4px;
+  animation: letItSnow 13.5s 4.5s linear infinite, shakeIt 4s 4.5s linear infinite;
+  -webkit-animation: letItSnow 13.5s 4.5s linear infinite, shakeIt 4s 4.5s linear infinite;
+  -moz-animation: letItSnow 13.5s 4.5s linear infinite, shakeIt 4s 4.5s linear infinite;
+  -ms-animation: letItSnow 13.5s 4.5s linear infinite, shakeIt 4s 4.5s linear infinite;
+  -o-animation: letItSnow 13.5s 4.5s linear infinite, shakeIt 4s 4.5s linear infinite;
 }
 .snow.s35:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 12px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 4px;
 }
 .snow.s35:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 12px;
   position: absolute;
-  width: 5px;
+  width: 4px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1271,14 +1271,14 @@
 
 .snow.s36 {
   height: 15px;
-  left: 1vw;
-  opacity: 0.7;
+  left: 42vw;
+  opacity: 0.6;
   width: 5px;
-  animation: letItSnow 12.5s 7s linear infinite, shakeIt 4s 7s linear infinite;
-  -webkit-animation: letItSnow 12.5s 7s linear infinite, shakeIt 4s 7s linear infinite;
-  -moz-animation: letItSnow 12.5s 7s linear infinite, shakeIt 4s 7s linear infinite;
-  -ms-animation: letItSnow 12.5s 7s linear infinite, shakeIt 4s 7s linear infinite;
-  -o-animation: letItSnow 12.5s 7s linear infinite, shakeIt 4s 7s linear infinite;
+  animation: letItSnow 15.2s 6.3333333333s linear infinite, shakeIt 4s 6.3333333333s linear infinite;
+  -webkit-animation: letItSnow 15.2s 6.3333333333s linear infinite, shakeIt 4s 6.3333333333s linear infinite;
+  -moz-animation: letItSnow 15.2s 6.3333333333s linear infinite, shakeIt 4s 6.3333333333s linear infinite;
+  -ms-animation: letItSnow 15.2s 6.3333333333s linear infinite, shakeIt 4s 6.3333333333s linear infinite;
+  -o-animation: letItSnow 15.2s 6.3333333333s linear infinite, shakeIt 4s 6.3333333333s linear infinite;
 }
 .snow.s36:after {
   background-color: var(--white);
@@ -1307,14 +1307,14 @@
 
 .snow.s37 {
   height: 9px;
-  left: 37vw;
-  opacity: 0.4;
+  left: 93vw;
+  opacity: 0.6;
   width: 3px;
-  animation: letItSnow 13s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
-  -webkit-animation: letItSnow 13s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
-  -moz-animation: letItSnow 13s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
-  -ms-animation: letItSnow 13s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
-  -o-animation: letItSnow 13s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
+  animation: letItSnow 11.25s 7s linear infinite, shakeIt 4s 7s linear infinite;
+  -webkit-animation: letItSnow 11.25s 7s linear infinite, shakeIt 4s 7s linear infinite;
+  -moz-animation: letItSnow 11.25s 7s linear infinite, shakeIt 4s 7s linear infinite;
+  -ms-animation: letItSnow 11.25s 7s linear infinite, shakeIt 4s 7s linear infinite;
+  -o-animation: letItSnow 11.25s 7s linear infinite, shakeIt 4s 7s linear infinite;
 }
 .snow.s37:after {
   background-color: var(--white);
@@ -1343,14 +1343,14 @@
 
 .snow.s38 {
   height: 9px;
-  left: 92vw;
-  opacity: 0.2;
+  left: 74vw;
+  opacity: 0.7;
   width: 3px;
-  animation: letItSnow 12s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
-  -webkit-animation: letItSnow 12s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
-  -moz-animation: letItSnow 12s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
-  -ms-animation: letItSnow 12s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
-  -o-animation: letItSnow 12s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
+  animation: letItSnow 14s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -webkit-animation: letItSnow 14s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -moz-animation: letItSnow 14s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -ms-animation: letItSnow 14s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -o-animation: letItSnow 14s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
 }
 .snow.s38:after {
   background-color: var(--white);
@@ -1378,35 +1378,35 @@
 }
 
 .snow.s39 {
-  height: 6px;
-  left: 88vw;
-  opacity: 0.5;
-  width: 2px;
-  animation: letItSnow 14.1666666667s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
-  -webkit-animation: letItSnow 14.1666666667s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
-  -moz-animation: letItSnow 14.1666666667s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
-  -ms-animation: letItSnow 14.1666666667s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
-  -o-animation: letItSnow 14.1666666667s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
+  height: 12px;
+  left: 6vw;
+  opacity: 0.1;
+  width: 4px;
+  animation: letItSnow 11.3333333333s 8.3333333333s linear infinite, shakeIt 4s 8.3333333333s linear infinite;
+  -webkit-animation: letItSnow 11.3333333333s 8.3333333333s linear infinite, shakeIt 4s 8.3333333333s linear infinite;
+  -moz-animation: letItSnow 11.3333333333s 8.3333333333s linear infinite, shakeIt 4s 8.3333333333s linear infinite;
+  -ms-animation: letItSnow 11.3333333333s 8.3333333333s linear infinite, shakeIt 4s 8.3333333333s linear infinite;
+  -o-animation: letItSnow 11.3333333333s 8.3333333333s linear infinite, shakeIt 4s 8.3333333333s linear infinite;
 }
 .snow.s39:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 12px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 4px;
 }
 .snow.s39:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 12px;
   position: absolute;
-  width: 2px;
+  width: 4px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1415,14 +1415,14 @@
 
 .snow.s40 {
   height: 12px;
-  left: 28vw;
-  opacity: 0.3;
+  left: 11vw;
+  opacity: 0.6;
   width: 4px;
-  animation: letItSnow 13s 12s linear infinite, shakeIt 4s 12s linear infinite;
-  -webkit-animation: letItSnow 13s 12s linear infinite, shakeIt 4s 12s linear infinite;
-  -moz-animation: letItSnow 13s 12s linear infinite, shakeIt 4s 12s linear infinite;
-  -ms-animation: letItSnow 13s 12s linear infinite, shakeIt 4s 12s linear infinite;
-  -o-animation: letItSnow 13s 12s linear infinite, shakeIt 4s 12s linear infinite;
+  animation: letItSnow 12.1428571429s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
+  -webkit-animation: letItSnow 12.1428571429s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
+  -moz-animation: letItSnow 12.1428571429s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
+  -ms-animation: letItSnow 12.1428571429s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
+  -o-animation: letItSnow 12.1428571429s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
 }
 .snow.s40:after {
   background-color: var(--white);
@@ -1450,35 +1450,35 @@
 }
 
 .snow.s41 {
-  height: 9px;
-  left: 100vw;
-  opacity: 0.2;
-  width: 3px;
-  animation: letItSnow 16s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
-  -webkit-animation: letItSnow 16s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
-  -moz-animation: letItSnow 16s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
-  -ms-animation: letItSnow 16s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
-  -o-animation: letItSnow 16s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
+  height: 6px;
+  left: 32vw;
+  opacity: 0.4;
+  width: 2px;
+  animation: letItSnow 15.1666666667s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
+  -webkit-animation: letItSnow 15.1666666667s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
+  -moz-animation: letItSnow 15.1666666667s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
+  -ms-animation: letItSnow 15.1666666667s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
+  -o-animation: letItSnow 15.1666666667s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
 }
 .snow.s41:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 2px;
 }
 .snow.s41:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 6px;
   position: absolute;
-  width: 3px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1487,14 +1487,14 @@
 
 .snow.s42 {
   height: 15px;
-  left: 51vw;
-  opacity: 0.4;
+  left: 6vw;
+  opacity: 0.3;
   width: 5px;
-  animation: letItSnow 15s 2.5s linear infinite, shakeIt 4s 2.5s linear infinite;
-  -webkit-animation: letItSnow 15s 2.5s linear infinite, shakeIt 4s 2.5s linear infinite;
-  -moz-animation: letItSnow 15s 2.5s linear infinite, shakeIt 4s 2.5s linear infinite;
-  -ms-animation: letItSnow 15s 2.5s linear infinite, shakeIt 4s 2.5s linear infinite;
-  -o-animation: letItSnow 15s 2.5s linear infinite, shakeIt 4s 2.5s linear infinite;
+  animation: letItSnow 15.5s 7.5s linear infinite, shakeIt 4s 7.5s linear infinite;
+  -webkit-animation: letItSnow 15.5s 7.5s linear infinite, shakeIt 4s 7.5s linear infinite;
+  -moz-animation: letItSnow 15.5s 7.5s linear infinite, shakeIt 4s 7.5s linear infinite;
+  -ms-animation: letItSnow 15.5s 7.5s linear infinite, shakeIt 4s 7.5s linear infinite;
+  -o-animation: letItSnow 15.5s 7.5s linear infinite, shakeIt 4s 7.5s linear infinite;
 }
 .snow.s42:after {
   background-color: var(--white);
@@ -1522,35 +1522,35 @@
 }
 
 .snow.s43 {
-  height: 12px;
-  left: 73vw;
-  opacity: 0.3;
-  width: 4px;
-  animation: letItSnow 11.5s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -webkit-animation: letItSnow 11.5s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -moz-animation: letItSnow 11.5s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -ms-animation: letItSnow 11.5s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -o-animation: letItSnow 11.5s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
+  height: 15px;
+  left: 48vw;
+  opacity: 0.1;
+  width: 5px;
+  animation: letItSnow 16s 8s linear infinite, shakeIt 4s 8s linear infinite;
+  -webkit-animation: letItSnow 16s 8s linear infinite, shakeIt 4s 8s linear infinite;
+  -moz-animation: letItSnow 16s 8s linear infinite, shakeIt 4s 8s linear infinite;
+  -ms-animation: letItSnow 16s 8s linear infinite, shakeIt 4s 8s linear infinite;
+  -o-animation: letItSnow 16s 8s linear infinite, shakeIt 4s 8s linear infinite;
 }
 .snow.s43:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 4px;
+  width: 5px;
 }
 .snow.s43:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 15px;
   position: absolute;
-  width: 4px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1558,35 +1558,35 @@
 }
 
 .snow.s44 {
-  height: 15px;
-  left: 9vw;
-  opacity: 0.7;
-  width: 5px;
-  animation: letItSnow 12.5s 11s linear infinite, shakeIt 4s 11s linear infinite;
-  -webkit-animation: letItSnow 12.5s 11s linear infinite, shakeIt 4s 11s linear infinite;
-  -moz-animation: letItSnow 12.5s 11s linear infinite, shakeIt 4s 11s linear infinite;
-  -ms-animation: letItSnow 12.5s 11s linear infinite, shakeIt 4s 11s linear infinite;
-  -o-animation: letItSnow 12.5s 11s linear infinite, shakeIt 4s 11s linear infinite;
+  height: 9px;
+  left: 93vw;
+  opacity: 0.1;
+  width: 3px;
+  animation: letItSnow 14.25s 3.3333333333s linear infinite, shakeIt 4s 3.3333333333s linear infinite;
+  -webkit-animation: letItSnow 14.25s 3.3333333333s linear infinite, shakeIt 4s 3.3333333333s linear infinite;
+  -moz-animation: letItSnow 14.25s 3.3333333333s linear infinite, shakeIt 4s 3.3333333333s linear infinite;
+  -ms-animation: letItSnow 14.25s 3.3333333333s linear infinite, shakeIt 4s 3.3333333333s linear infinite;
+  -o-animation: letItSnow 14.25s 3.3333333333s linear infinite, shakeIt 4s 3.3333333333s linear infinite;
 }
 .snow.s44:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 3px;
 }
 .snow.s44:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 9px;
   position: absolute;
-  width: 5px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1594,35 +1594,35 @@
 }
 
 .snow.s45 {
-  height: 15px;
-  left: 64vw;
-  opacity: 0.1;
-  width: 5px;
-  animation: letItSnow 13.5s 3.3333333333s linear infinite, shakeIt 4s 3.3333333333s linear infinite;
-  -webkit-animation: letItSnow 13.5s 3.3333333333s linear infinite, shakeIt 4s 3.3333333333s linear infinite;
-  -moz-animation: letItSnow 13.5s 3.3333333333s linear infinite, shakeIt 4s 3.3333333333s linear infinite;
-  -ms-animation: letItSnow 13.5s 3.3333333333s linear infinite, shakeIt 4s 3.3333333333s linear infinite;
-  -o-animation: letItSnow 13.5s 3.3333333333s linear infinite, shakeIt 4s 3.3333333333s linear infinite;
+  height: 6px;
+  left: 5vw;
+  opacity: 0.6;
+  width: 2px;
+  animation: letItSnow 12s 7s linear infinite, shakeIt 4s 7s linear infinite;
+  -webkit-animation: letItSnow 12s 7s linear infinite, shakeIt 4s 7s linear infinite;
+  -moz-animation: letItSnow 12s 7s linear infinite, shakeIt 4s 7s linear infinite;
+  -ms-animation: letItSnow 12s 7s linear infinite, shakeIt 4s 7s linear infinite;
+  -o-animation: letItSnow 12s 7s linear infinite, shakeIt 4s 7s linear infinite;
 }
 .snow.s45:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 2px;
 }
 .snow.s45:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 6px;
   position: absolute;
-  width: 5px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1630,35 +1630,35 @@
 }
 
 .snow.s46 {
-  height: 15px;
-  left: 3vw;
-  opacity: 0.2;
-  width: 5px;
-  animation: letItSnow 15.5s 11s linear infinite, shakeIt 4s 11s linear infinite;
-  -webkit-animation: letItSnow 15.5s 11s linear infinite, shakeIt 4s 11s linear infinite;
-  -moz-animation: letItSnow 15.5s 11s linear infinite, shakeIt 4s 11s linear infinite;
-  -ms-animation: letItSnow 15.5s 11s linear infinite, shakeIt 4s 11s linear infinite;
-  -o-animation: letItSnow 15.5s 11s linear infinite, shakeIt 4s 11s linear infinite;
+  height: 9px;
+  left: 60vw;
+  opacity: 0.6;
+  width: 3px;
+  animation: letItSnow 11.1666666667s 4s linear infinite, shakeIt 4s 4s linear infinite;
+  -webkit-animation: letItSnow 11.1666666667s 4s linear infinite, shakeIt 4s 4s linear infinite;
+  -moz-animation: letItSnow 11.1666666667s 4s linear infinite, shakeIt 4s 4s linear infinite;
+  -ms-animation: letItSnow 11.1666666667s 4s linear infinite, shakeIt 4s 4s linear infinite;
+  -o-animation: letItSnow 11.1666666667s 4s linear infinite, shakeIt 4s 4s linear infinite;
 }
 .snow.s46:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 3px;
 }
 .snow.s46:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 9px;
   position: absolute;
-  width: 5px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1667,14 +1667,14 @@
 
 .snow.s47 {
   height: 9px;
-  left: 78vw;
-  opacity: 0.1;
+  left: 66vw;
+  opacity: 0.7;
   width: 3px;
-  animation: letItSnow 12.3333333333s 12s linear infinite, shakeIt 4s 12s linear infinite;
-  -webkit-animation: letItSnow 12.3333333333s 12s linear infinite, shakeIt 4s 12s linear infinite;
-  -moz-animation: letItSnow 12.3333333333s 12s linear infinite, shakeIt 4s 12s linear infinite;
-  -ms-animation: letItSnow 12.3333333333s 12s linear infinite, shakeIt 4s 12s linear infinite;
-  -o-animation: letItSnow 12.3333333333s 12s linear infinite, shakeIt 4s 12s linear infinite;
+  animation: letItSnow 12.3333333333s 10.25s linear infinite, shakeIt 4s 10.25s linear infinite;
+  -webkit-animation: letItSnow 12.3333333333s 10.25s linear infinite, shakeIt 4s 10.25s linear infinite;
+  -moz-animation: letItSnow 12.3333333333s 10.25s linear infinite, shakeIt 4s 10.25s linear infinite;
+  -ms-animation: letItSnow 12.3333333333s 10.25s linear infinite, shakeIt 4s 10.25s linear infinite;
+  -o-animation: letItSnow 12.3333333333s 10.25s linear infinite, shakeIt 4s 10.25s linear infinite;
 }
 .snow.s47:after {
   background-color: var(--white);
@@ -1702,35 +1702,35 @@
 }
 
 .snow.s48 {
-  height: 15px;
-  left: 17vw;
-  opacity: 0.2;
-  width: 5px;
-  animation: letItSnow 12.1666666667s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
-  -webkit-animation: letItSnow 12.1666666667s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
-  -moz-animation: letItSnow 12.1666666667s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
-  -ms-animation: letItSnow 12.1666666667s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
-  -o-animation: letItSnow 12.1666666667s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
+  height: 6px;
+  left: 24vw;
+  opacity: 0.1;
+  width: 2px;
+  animation: letItSnow 13.1666666667s 10s linear infinite, shakeIt 4s 10s linear infinite;
+  -webkit-animation: letItSnow 13.1666666667s 10s linear infinite, shakeIt 4s 10s linear infinite;
+  -moz-animation: letItSnow 13.1666666667s 10s linear infinite, shakeIt 4s 10s linear infinite;
+  -ms-animation: letItSnow 13.1666666667s 10s linear infinite, shakeIt 4s 10s linear infinite;
+  -o-animation: letItSnow 13.1666666667s 10s linear infinite, shakeIt 4s 10s linear infinite;
 }
 .snow.s48:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 2px;
 }
 .snow.s48:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 6px;
   position: absolute;
-  width: 5px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1738,35 +1738,35 @@
 }
 
 .snow.s49 {
-  height: 9px;
-  left: 9vw;
-  opacity: 0.7;
-  width: 3px;
-  animation: letItSnow 15.2s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
-  -webkit-animation: letItSnow 15.2s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
-  -moz-animation: letItSnow 15.2s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
-  -ms-animation: letItSnow 15.2s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
-  -o-animation: letItSnow 15.2s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
+  height: 12px;
+  left: 16vw;
+  opacity: 0.4;
+  width: 4px;
+  animation: letItSnow 15s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  -webkit-animation: letItSnow 15s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  -moz-animation: letItSnow 15s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  -ms-animation: letItSnow 15s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  -o-animation: letItSnow 15s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
 }
 .snow.s49:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 12px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 4px;
 }
 .snow.s49:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 12px;
   position: absolute;
-  width: 3px;
+  width: 4px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1774,35 +1774,35 @@
 }
 
 .snow.s50 {
-  height: 6px;
-  left: 88vw;
-  opacity: 0.4;
-  width: 2px;
-  animation: letItSnow 11.25s 8.3333333333s linear infinite, shakeIt 4s 8.3333333333s linear infinite;
-  -webkit-animation: letItSnow 11.25s 8.3333333333s linear infinite, shakeIt 4s 8.3333333333s linear infinite;
-  -moz-animation: letItSnow 11.25s 8.3333333333s linear infinite, shakeIt 4s 8.3333333333s linear infinite;
-  -ms-animation: letItSnow 11.25s 8.3333333333s linear infinite, shakeIt 4s 8.3333333333s linear infinite;
-  -o-animation: letItSnow 11.25s 8.3333333333s linear infinite, shakeIt 4s 8.3333333333s linear infinite;
+  height: 15px;
+  left: 18vw;
+  opacity: 0.6;
+  width: 5px;
+  animation: letItSnow 14.1428571429s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
+  -webkit-animation: letItSnow 14.1428571429s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
+  -moz-animation: letItSnow 14.1428571429s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
+  -ms-animation: letItSnow 14.1428571429s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
+  -o-animation: letItSnow 14.1428571429s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
 }
 .snow.s50:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 5px;
 }
 .snow.s50:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 15px;
   position: absolute;
-  width: 2px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1810,35 +1810,35 @@
 }
 
 .snow.s51 {
-  height: 6px;
-  left: 43vw;
-  opacity: 0.2;
-  width: 2px;
-  animation: letItSnow 11.1666666667s 8.2s linear infinite, shakeIt 4s 8.2s linear infinite;
-  -webkit-animation: letItSnow 11.1666666667s 8.2s linear infinite, shakeIt 4s 8.2s linear infinite;
-  -moz-animation: letItSnow 11.1666666667s 8.2s linear infinite, shakeIt 4s 8.2s linear infinite;
-  -ms-animation: letItSnow 11.1666666667s 8.2s linear infinite, shakeIt 4s 8.2s linear infinite;
-  -o-animation: letItSnow 11.1666666667s 8.2s linear infinite, shakeIt 4s 8.2s linear infinite;
+  height: 15px;
+  left: 7vw;
+  opacity: 0.7;
+  width: 5px;
+  animation: letItSnow 13.2s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
+  -webkit-animation: letItSnow 13.2s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
+  -moz-animation: letItSnow 13.2s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
+  -ms-animation: letItSnow 13.2s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
+  -o-animation: letItSnow 13.2s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
 }
 .snow.s51:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 5px;
 }
 .snow.s51:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 15px;
   position: absolute;
-  width: 2px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1846,35 +1846,35 @@
 }
 
 .snow.s52 {
-  height: 9px;
-  left: 44vw;
-  opacity: 0.4;
-  width: 3px;
-  animation: letItSnow 14.1666666667s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
-  -webkit-animation: letItSnow 14.1666666667s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
-  -moz-animation: letItSnow 14.1666666667s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
-  -ms-animation: letItSnow 14.1666666667s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
-  -o-animation: letItSnow 14.1666666667s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
+  height: 12px;
+  left: 7vw;
+  opacity: 0.2;
+  width: 4px;
+  animation: letItSnow 16s 7.25s linear infinite, shakeIt 4s 7.25s linear infinite;
+  -webkit-animation: letItSnow 16s 7.25s linear infinite, shakeIt 4s 7.25s linear infinite;
+  -moz-animation: letItSnow 16s 7.25s linear infinite, shakeIt 4s 7.25s linear infinite;
+  -ms-animation: letItSnow 16s 7.25s linear infinite, shakeIt 4s 7.25s linear infinite;
+  -o-animation: letItSnow 16s 7.25s linear infinite, shakeIt 4s 7.25s linear infinite;
 }
 .snow.s52:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 12px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 4px;
 }
 .snow.s52:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 12px;
   position: absolute;
-  width: 3px;
+  width: 4px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1882,35 +1882,35 @@
 }
 
 .snow.s53 {
-  height: 9px;
-  left: 24vw;
+  height: 6px;
+  left: 12vw;
   opacity: 0.4;
-  width: 3px;
-  animation: letItSnow 11.2s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
-  -webkit-animation: letItSnow 11.2s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
-  -moz-animation: letItSnow 11.2s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
-  -ms-animation: letItSnow 11.2s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
-  -o-animation: letItSnow 11.2s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
+  width: 2px;
+  animation: letItSnow 14.3333333333s 9.2s linear infinite, shakeIt 4s 9.2s linear infinite;
+  -webkit-animation: letItSnow 14.3333333333s 9.2s linear infinite, shakeIt 4s 9.2s linear infinite;
+  -moz-animation: letItSnow 14.3333333333s 9.2s linear infinite, shakeIt 4s 9.2s linear infinite;
+  -ms-animation: letItSnow 14.3333333333s 9.2s linear infinite, shakeIt 4s 9.2s linear infinite;
+  -o-animation: letItSnow 14.3333333333s 9.2s linear infinite, shakeIt 4s 9.2s linear infinite;
 }
 .snow.s53:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 2px;
 }
 .snow.s53:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 6px;
   position: absolute;
-  width: 3px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1918,35 +1918,35 @@
 }
 
 .snow.s54 {
-  height: 6px;
-  left: 25vw;
-  opacity: 0.1;
-  width: 2px;
-  animation: letItSnow 15.2s 10.5s linear infinite, shakeIt 4s 10.5s linear infinite;
-  -webkit-animation: letItSnow 15.2s 10.5s linear infinite, shakeIt 4s 10.5s linear infinite;
-  -moz-animation: letItSnow 15.2s 10.5s linear infinite, shakeIt 4s 10.5s linear infinite;
-  -ms-animation: letItSnow 15.2s 10.5s linear infinite, shakeIt 4s 10.5s linear infinite;
-  -o-animation: letItSnow 15.2s 10.5s linear infinite, shakeIt 4s 10.5s linear infinite;
+  height: 12px;
+  left: 37vw;
+  opacity: 0.6;
+  width: 4px;
+  animation: letItSnow 14.3333333333s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  -webkit-animation: letItSnow 14.3333333333s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  -moz-animation: letItSnow 14.3333333333s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  -ms-animation: letItSnow 14.3333333333s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  -o-animation: letItSnow 14.3333333333s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
 }
 .snow.s54:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 12px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 4px;
 }
 .snow.s54:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 12px;
   position: absolute;
-  width: 2px;
+  width: 4px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1954,35 +1954,35 @@
 }
 
 .snow.s55 {
-  height: 9px;
-  left: 52vw;
-  opacity: 0.5;
-  width: 3px;
-  animation: letItSnow 16s 12.3333333333s linear infinite, shakeIt 4s 12.3333333333s linear infinite;
-  -webkit-animation: letItSnow 16s 12.3333333333s linear infinite, shakeIt 4s 12.3333333333s linear infinite;
-  -moz-animation: letItSnow 16s 12.3333333333s linear infinite, shakeIt 4s 12.3333333333s linear infinite;
-  -ms-animation: letItSnow 16s 12.3333333333s linear infinite, shakeIt 4s 12.3333333333s linear infinite;
-  -o-animation: letItSnow 16s 12.3333333333s linear infinite, shakeIt 4s 12.3333333333s linear infinite;
+  height: 12px;
+  left: 32vw;
+  opacity: 0.7;
+  width: 4px;
+  animation: letItSnow 11.5s 3s linear infinite, shakeIt 4s 3s linear infinite;
+  -webkit-animation: letItSnow 11.5s 3s linear infinite, shakeIt 4s 3s linear infinite;
+  -moz-animation: letItSnow 11.5s 3s linear infinite, shakeIt 4s 3s linear infinite;
+  -ms-animation: letItSnow 11.5s 3s linear infinite, shakeIt 4s 3s linear infinite;
+  -o-animation: letItSnow 11.5s 3s linear infinite, shakeIt 4s 3s linear infinite;
 }
 .snow.s55:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 12px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 4px;
 }
 .snow.s55:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 12px;
   position: absolute;
-  width: 3px;
+  width: 4px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -1990,35 +1990,35 @@
 }
 
 .snow.s56 {
-  height: 12px;
-  left: 74vw;
-  opacity: 0.7;
-  width: 4px;
-  animation: letItSnow 14.25s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
-  -webkit-animation: letItSnow 14.25s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
-  -moz-animation: letItSnow 14.25s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
-  -ms-animation: letItSnow 14.25s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
-  -o-animation: letItSnow 14.25s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  height: 15px;
+  left: 57vw;
+  opacity: 0.5;
+  width: 5px;
+  animation: letItSnow 14.25s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  -webkit-animation: letItSnow 14.25s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  -moz-animation: letItSnow 14.25s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  -ms-animation: letItSnow 14.25s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  -o-animation: letItSnow 14.25s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
 }
 .snow.s56:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 4px;
+  width: 5px;
 }
 .snow.s56:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 15px;
   position: absolute;
-  width: 4px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2026,35 +2026,35 @@
 }
 
 .snow.s57 {
-  height: 12px;
+  height: 15px;
   left: 26vw;
-  opacity: 0.4;
-  width: 4px;
-  animation: letItSnow 12.1666666667s 7.2s linear infinite, shakeIt 4s 7.2s linear infinite;
-  -webkit-animation: letItSnow 12.1666666667s 7.2s linear infinite, shakeIt 4s 7.2s linear infinite;
-  -moz-animation: letItSnow 12.1666666667s 7.2s linear infinite, shakeIt 4s 7.2s linear infinite;
-  -ms-animation: letItSnow 12.1666666667s 7.2s linear infinite, shakeIt 4s 7.2s linear infinite;
-  -o-animation: letItSnow 12.1666666667s 7.2s linear infinite, shakeIt 4s 7.2s linear infinite;
+  opacity: 0.1;
+  width: 5px;
+  animation: letItSnow 13.25s 7.25s linear infinite, shakeIt 4s 7.25s linear infinite;
+  -webkit-animation: letItSnow 13.25s 7.25s linear infinite, shakeIt 4s 7.25s linear infinite;
+  -moz-animation: letItSnow 13.25s 7.25s linear infinite, shakeIt 4s 7.25s linear infinite;
+  -ms-animation: letItSnow 13.25s 7.25s linear infinite, shakeIt 4s 7.25s linear infinite;
+  -o-animation: letItSnow 13.25s 7.25s linear infinite, shakeIt 4s 7.25s linear infinite;
 }
 .snow.s57:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 4px;
+  width: 5px;
 }
 .snow.s57:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 15px;
   position: absolute;
-  width: 4px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2063,14 +2063,14 @@
 
 .snow.s58 {
   height: 15px;
-  left: 28vw;
-  opacity: 0.6;
+  left: 65vw;
+  opacity: 0.3;
   width: 5px;
-  animation: letItSnow 14.2s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
-  -webkit-animation: letItSnow 14.2s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
-  -moz-animation: letItSnow 14.2s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
-  -ms-animation: letItSnow 14.2s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
-  -o-animation: letItSnow 14.2s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
+  animation: letItSnow 11.25s 2.25s linear infinite, shakeIt 4s 2.25s linear infinite;
+  -webkit-animation: letItSnow 11.25s 2.25s linear infinite, shakeIt 4s 2.25s linear infinite;
+  -moz-animation: letItSnow 11.25s 2.25s linear infinite, shakeIt 4s 2.25s linear infinite;
+  -ms-animation: letItSnow 11.25s 2.25s linear infinite, shakeIt 4s 2.25s linear infinite;
+  -o-animation: letItSnow 11.25s 2.25s linear infinite, shakeIt 4s 2.25s linear infinite;
 }
 .snow.s58:after {
   background-color: var(--white);
@@ -2098,35 +2098,35 @@
 }
 
 .snow.s59 {
-  height: 12px;
-  left: 12vw;
-  opacity: 0.3;
-  width: 4px;
-  animation: letItSnow 11.1666666667s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
-  -webkit-animation: letItSnow 11.1666666667s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
-  -moz-animation: letItSnow 11.1666666667s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
-  -ms-animation: letItSnow 11.1666666667s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
-  -o-animation: letItSnow 11.1666666667s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  height: 9px;
+  left: 73vw;
+  opacity: 0.4;
+  width: 3px;
+  animation: letItSnow 12.1666666667s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
+  -webkit-animation: letItSnow 12.1666666667s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
+  -moz-animation: letItSnow 12.1666666667s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
+  -ms-animation: letItSnow 12.1666666667s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
+  -o-animation: letItSnow 12.1666666667s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
 }
 .snow.s59:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 4px;
+  width: 3px;
 }
 .snow.s59:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 9px;
   position: absolute;
-  width: 4px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2134,35 +2134,35 @@
 }
 
 .snow.s60 {
-  height: 9px;
-  left: 35vw;
-  opacity: 0.1;
-  width: 3px;
-  animation: letItSnow 12.1666666667s 10.2s linear infinite, shakeIt 4s 10.2s linear infinite;
-  -webkit-animation: letItSnow 12.1666666667s 10.2s linear infinite, shakeIt 4s 10.2s linear infinite;
-  -moz-animation: letItSnow 12.1666666667s 10.2s linear infinite, shakeIt 4s 10.2s linear infinite;
-  -ms-animation: letItSnow 12.1666666667s 10.2s linear infinite, shakeIt 4s 10.2s linear infinite;
-  -o-animation: letItSnow 12.1666666667s 10.2s linear infinite, shakeIt 4s 10.2s linear infinite;
+  height: 15px;
+  left: 26vw;
+  opacity: 0.3;
+  width: 5px;
+  animation: letItSnow 12.5s 5s linear infinite, shakeIt 4s 5s linear infinite;
+  -webkit-animation: letItSnow 12.5s 5s linear infinite, shakeIt 4s 5s linear infinite;
+  -moz-animation: letItSnow 12.5s 5s linear infinite, shakeIt 4s 5s linear infinite;
+  -ms-animation: letItSnow 12.5s 5s linear infinite, shakeIt 4s 5s linear infinite;
+  -o-animation: letItSnow 12.5s 5s linear infinite, shakeIt 4s 5s linear infinite;
 }
 .snow.s60:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 5px;
 }
 .snow.s60:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 15px;
   position: absolute;
-  width: 3px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2170,35 +2170,35 @@
 }
 
 .snow.s61 {
-  height: 9px;
-  left: 91vw;
-  opacity: 0.2;
-  width: 3px;
-  animation: letItSnow 13.5s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
-  -webkit-animation: letItSnow 13.5s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
-  -moz-animation: letItSnow 13.5s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
-  -ms-animation: letItSnow 13.5s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
-  -o-animation: letItSnow 13.5s 9.5s linear infinite, shakeIt 4s 9.5s linear infinite;
+  height: 12px;
+  left: 29vw;
+  opacity: 0.7;
+  width: 4px;
+  animation: letItSnow 15.2s 2.25s linear infinite, shakeIt 4s 2.25s linear infinite;
+  -webkit-animation: letItSnow 15.2s 2.25s linear infinite, shakeIt 4s 2.25s linear infinite;
+  -moz-animation: letItSnow 15.2s 2.25s linear infinite, shakeIt 4s 2.25s linear infinite;
+  -ms-animation: letItSnow 15.2s 2.25s linear infinite, shakeIt 4s 2.25s linear infinite;
+  -o-animation: letItSnow 15.2s 2.25s linear infinite, shakeIt 4s 2.25s linear infinite;
 }
 .snow.s61:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 12px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 4px;
 }
 .snow.s61:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 12px;
   position: absolute;
-  width: 3px;
+  width: 4px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2206,35 +2206,35 @@
 }
 
 .snow.s62 {
-  height: 12px;
-  left: 13vw;
-  opacity: 0.1;
-  width: 4px;
-  animation: letItSnow 14s 2s linear infinite, shakeIt 4s 2s linear infinite;
-  -webkit-animation: letItSnow 14s 2s linear infinite, shakeIt 4s 2s linear infinite;
-  -moz-animation: letItSnow 14s 2s linear infinite, shakeIt 4s 2s linear infinite;
-  -ms-animation: letItSnow 14s 2s linear infinite, shakeIt 4s 2s linear infinite;
-  -o-animation: letItSnow 14s 2s linear infinite, shakeIt 4s 2s linear infinite;
+  height: 15px;
+  left: 7vw;
+  opacity: 0.6;
+  width: 5px;
+  animation: letItSnow 12.5s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
+  -webkit-animation: letItSnow 12.5s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
+  -moz-animation: letItSnow 12.5s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
+  -ms-animation: letItSnow 12.5s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
+  -o-animation: letItSnow 12.5s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
 }
 .snow.s62:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 4px;
+  width: 5px;
 }
 .snow.s62:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 15px;
   position: absolute;
-  width: 4px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2242,35 +2242,35 @@
 }
 
 .snow.s63 {
-  height: 6px;
-  left: 98vw;
-  opacity: 0.6;
-  width: 2px;
-  animation: letItSnow 15.2s 3.5s linear infinite, shakeIt 4s 3.5s linear infinite;
-  -webkit-animation: letItSnow 15.2s 3.5s linear infinite, shakeIt 4s 3.5s linear infinite;
-  -moz-animation: letItSnow 15.2s 3.5s linear infinite, shakeIt 4s 3.5s linear infinite;
-  -ms-animation: letItSnow 15.2s 3.5s linear infinite, shakeIt 4s 3.5s linear infinite;
-  -o-animation: letItSnow 15.2s 3.5s linear infinite, shakeIt 4s 3.5s linear infinite;
+  height: 15px;
+  left: 12vw;
+  opacity: 0.2;
+  width: 5px;
+  animation: letItSnow 12.1666666667s 2.5s linear infinite, shakeIt 4s 2.5s linear infinite;
+  -webkit-animation: letItSnow 12.1666666667s 2.5s linear infinite, shakeIt 4s 2.5s linear infinite;
+  -moz-animation: letItSnow 12.1666666667s 2.5s linear infinite, shakeIt 4s 2.5s linear infinite;
+  -ms-animation: letItSnow 12.1666666667s 2.5s linear infinite, shakeIt 4s 2.5s linear infinite;
+  -o-animation: letItSnow 12.1666666667s 2.5s linear infinite, shakeIt 4s 2.5s linear infinite;
 }
 .snow.s63:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 5px;
 }
 .snow.s63:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 15px;
   position: absolute;
-  width: 2px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2278,35 +2278,35 @@
 }
 
 .snow.s64 {
-  height: 6px;
-  left: 3vw;
-  opacity: 0.2;
-  width: 2px;
-  animation: letItSnow 15.2s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
-  -webkit-animation: letItSnow 15.2s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
-  -moz-animation: letItSnow 15.2s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
-  -ms-animation: letItSnow 15.2s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
-  -o-animation: letItSnow 15.2s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
+  height: 9px;
+  left: 98vw;
+  opacity: 0.6;
+  width: 3px;
+  animation: letItSnow 13.5s 13s linear infinite, shakeIt 4s 13s linear infinite;
+  -webkit-animation: letItSnow 13.5s 13s linear infinite, shakeIt 4s 13s linear infinite;
+  -moz-animation: letItSnow 13.5s 13s linear infinite, shakeIt 4s 13s linear infinite;
+  -ms-animation: letItSnow 13.5s 13s linear infinite, shakeIt 4s 13s linear infinite;
+  -o-animation: letItSnow 13.5s 13s linear infinite, shakeIt 4s 13s linear infinite;
 }
 .snow.s64:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 3px;
 }
 .snow.s64:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 9px;
   position: absolute;
-  width: 2px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2315,14 +2315,14 @@
 
 .snow.s65 {
   height: 12px;
-  left: 87vw;
-  opacity: 0.7;
+  left: 68vw;
+  opacity: 0.3;
   width: 4px;
-  animation: letItSnow 11.3333333333s 13s linear infinite, shakeIt 4s 13s linear infinite;
-  -webkit-animation: letItSnow 11.3333333333s 13s linear infinite, shakeIt 4s 13s linear infinite;
-  -moz-animation: letItSnow 11.3333333333s 13s linear infinite, shakeIt 4s 13s linear infinite;
-  -ms-animation: letItSnow 11.3333333333s 13s linear infinite, shakeIt 4s 13s linear infinite;
-  -o-animation: letItSnow 11.3333333333s 13s linear infinite, shakeIt 4s 13s linear infinite;
+  animation: letItSnow 11.1666666667s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -webkit-animation: letItSnow 11.1666666667s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -moz-animation: letItSnow 11.1666666667s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -ms-animation: letItSnow 11.1666666667s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -o-animation: letItSnow 11.1666666667s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
 }
 .snow.s65:after {
   background-color: var(--white);
@@ -2351,14 +2351,14 @@
 
 .snow.s66 {
   height: 6px;
-  left: 83vw;
-  opacity: 0.5;
+  left: 63vw;
+  opacity: 0.1;
   width: 2px;
-  animation: letItSnow 14.2s 8.3333333333s linear infinite, shakeIt 4s 8.3333333333s linear infinite;
-  -webkit-animation: letItSnow 14.2s 8.3333333333s linear infinite, shakeIt 4s 8.3333333333s linear infinite;
-  -moz-animation: letItSnow 14.2s 8.3333333333s linear infinite, shakeIt 4s 8.3333333333s linear infinite;
-  -ms-animation: letItSnow 14.2s 8.3333333333s linear infinite, shakeIt 4s 8.3333333333s linear infinite;
-  -o-animation: letItSnow 14.2s 8.3333333333s linear infinite, shakeIt 4s 8.3333333333s linear infinite;
+  animation: letItSnow 13.3333333333s 3.25s linear infinite, shakeIt 4s 3.25s linear infinite;
+  -webkit-animation: letItSnow 13.3333333333s 3.25s linear infinite, shakeIt 4s 3.25s linear infinite;
+  -moz-animation: letItSnow 13.3333333333s 3.25s linear infinite, shakeIt 4s 3.25s linear infinite;
+  -ms-animation: letItSnow 13.3333333333s 3.25s linear infinite, shakeIt 4s 3.25s linear infinite;
+  -o-animation: letItSnow 13.3333333333s 3.25s linear infinite, shakeIt 4s 3.25s linear infinite;
 }
 .snow.s66:after {
   background-color: var(--white);
@@ -2386,35 +2386,35 @@
 }
 
 .snow.s67 {
-  height: 15px;
-  left: 30vw;
-  opacity: 0.1;
-  width: 5px;
-  animation: letItSnow 15s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
-  -webkit-animation: letItSnow 15s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
-  -moz-animation: letItSnow 15s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
-  -ms-animation: letItSnow 15s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
-  -o-animation: letItSnow 15s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
+  height: 12px;
+  left: 5vw;
+  opacity: 0.7;
+  width: 4px;
+  animation: letItSnow 12s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
+  -webkit-animation: letItSnow 12s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
+  -moz-animation: letItSnow 12s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
+  -ms-animation: letItSnow 12s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
+  -o-animation: letItSnow 12s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
 }
 .snow.s67:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 12px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 4px;
 }
 .snow.s67:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 12px;
   position: absolute;
-  width: 5px;
+  width: 4px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2422,35 +2422,35 @@
 }
 
 .snow.s68 {
-  height: 15px;
-  left: 91vw;
-  opacity: 0.6;
-  width: 5px;
-  animation: letItSnow 11.3333333333s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -webkit-animation: letItSnow 11.3333333333s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -moz-animation: letItSnow 11.3333333333s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -ms-animation: letItSnow 11.3333333333s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -o-animation: letItSnow 11.3333333333s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
+  height: 9px;
+  left: 11vw;
+  opacity: 0.5;
+  width: 3px;
+  animation: letItSnow 12.3333333333s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
+  -webkit-animation: letItSnow 12.3333333333s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
+  -moz-animation: letItSnow 12.3333333333s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
+  -ms-animation: letItSnow 12.3333333333s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
+  -o-animation: letItSnow 12.3333333333s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
 }
 .snow.s68:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 3px;
 }
 .snow.s68:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 9px;
   position: absolute;
-  width: 5px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2458,35 +2458,35 @@
 }
 
 .snow.s69 {
-  height: 6px;
-  left: 56vw;
-  opacity: 0.7;
-  width: 2px;
-  animation: letItSnow 15.3333333333s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
-  -webkit-animation: letItSnow 15.3333333333s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
-  -moz-animation: letItSnow 15.3333333333s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
-  -ms-animation: letItSnow 15.3333333333s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
-  -o-animation: letItSnow 15.3333333333s 12.2s linear infinite, shakeIt 4s 12.2s linear infinite;
+  height: 12px;
+  left: 96vw;
+  opacity: 0.2;
+  width: 4px;
+  animation: letItSnow 11.25s 8.2s linear infinite, shakeIt 4s 8.2s linear infinite;
+  -webkit-animation: letItSnow 11.25s 8.2s linear infinite, shakeIt 4s 8.2s linear infinite;
+  -moz-animation: letItSnow 11.25s 8.2s linear infinite, shakeIt 4s 8.2s linear infinite;
+  -ms-animation: letItSnow 11.25s 8.2s linear infinite, shakeIt 4s 8.2s linear infinite;
+  -o-animation: letItSnow 11.25s 8.2s linear infinite, shakeIt 4s 8.2s linear infinite;
 }
 .snow.s69:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 12px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 4px;
 }
 .snow.s69:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 12px;
   position: absolute;
-  width: 2px;
+  width: 4px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2494,35 +2494,35 @@
 }
 
 .snow.s70 {
-  height: 9px;
-  left: 60vw;
+  height: 12px;
+  left: 4vw;
   opacity: 0.1;
-  width: 3px;
-  animation: letItSnow 12.1666666667s 6.5s linear infinite, shakeIt 4s 6.5s linear infinite;
-  -webkit-animation: letItSnow 12.1666666667s 6.5s linear infinite, shakeIt 4s 6.5s linear infinite;
-  -moz-animation: letItSnow 12.1666666667s 6.5s linear infinite, shakeIt 4s 6.5s linear infinite;
-  -ms-animation: letItSnow 12.1666666667s 6.5s linear infinite, shakeIt 4s 6.5s linear infinite;
-  -o-animation: letItSnow 12.1666666667s 6.5s linear infinite, shakeIt 4s 6.5s linear infinite;
+  width: 4px;
+  animation: letItSnow 13.2s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
+  -webkit-animation: letItSnow 13.2s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
+  -moz-animation: letItSnow 13.2s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
+  -ms-animation: letItSnow 13.2s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
+  -o-animation: letItSnow 13.2s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
 }
 .snow.s70:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 12px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 4px;
 }
 .snow.s70:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 12px;
   position: absolute;
-  width: 3px;
+  width: 4px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2531,14 +2531,14 @@
 
 .snow.s71 {
   height: 9px;
-  left: 90vw;
-  opacity: 0.7;
+  left: 21vw;
+  opacity: 0.4;
   width: 3px;
-  animation: letItSnow 13.5s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
-  -webkit-animation: letItSnow 13.5s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
-  -moz-animation: letItSnow 13.5s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
-  -ms-animation: letItSnow 13.5s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
-  -o-animation: letItSnow 13.5s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
+  animation: letItSnow 12.25s 6.25s linear infinite, shakeIt 4s 6.25s linear infinite;
+  -webkit-animation: letItSnow 12.25s 6.25s linear infinite, shakeIt 4s 6.25s linear infinite;
+  -moz-animation: letItSnow 12.25s 6.25s linear infinite, shakeIt 4s 6.25s linear infinite;
+  -ms-animation: letItSnow 12.25s 6.25s linear infinite, shakeIt 4s 6.25s linear infinite;
+  -o-animation: letItSnow 12.25s 6.25s linear infinite, shakeIt 4s 6.25s linear infinite;
 }
 .snow.s71:after {
   background-color: var(--white);
@@ -2567,14 +2567,14 @@
 
 .snow.s72 {
   height: 12px;
-  left: 55vw;
-  opacity: 0.6;
+  left: 98vw;
+  opacity: 0.3;
   width: 4px;
-  animation: letItSnow 11.5s 9.2s linear infinite, shakeIt 4s 9.2s linear infinite;
-  -webkit-animation: letItSnow 11.5s 9.2s linear infinite, shakeIt 4s 9.2s linear infinite;
-  -moz-animation: letItSnow 11.5s 9.2s linear infinite, shakeIt 4s 9.2s linear infinite;
-  -ms-animation: letItSnow 11.5s 9.2s linear infinite, shakeIt 4s 9.2s linear infinite;
-  -o-animation: letItSnow 11.5s 9.2s linear infinite, shakeIt 4s 9.2s linear infinite;
+  animation: letItSnow 11.5s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
+  -webkit-animation: letItSnow 11.5s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
+  -moz-animation: letItSnow 11.5s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
+  -ms-animation: letItSnow 11.5s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
+  -o-animation: letItSnow 11.5s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
 }
 .snow.s72:after {
   background-color: var(--white);
@@ -2602,35 +2602,35 @@
 }
 
 .snow.s73 {
-  height: 12px;
-  left: 16vw;
-  opacity: 0.1;
-  width: 4px;
-  animation: letItSnow 15s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
-  -webkit-animation: letItSnow 15s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
-  -moz-animation: letItSnow 15s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
-  -ms-animation: letItSnow 15s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
-  -o-animation: letItSnow 15s 4.3333333333s linear infinite, shakeIt 4s 4.3333333333s linear infinite;
+  height: 9px;
+  left: 56vw;
+  opacity: 0.4;
+  width: 3px;
+  animation: letItSnow 14s 7.5s linear infinite, shakeIt 4s 7.5s linear infinite;
+  -webkit-animation: letItSnow 14s 7.5s linear infinite, shakeIt 4s 7.5s linear infinite;
+  -moz-animation: letItSnow 14s 7.5s linear infinite, shakeIt 4s 7.5s linear infinite;
+  -ms-animation: letItSnow 14s 7.5s linear infinite, shakeIt 4s 7.5s linear infinite;
+  -o-animation: letItSnow 14s 7.5s linear infinite, shakeIt 4s 7.5s linear infinite;
 }
 .snow.s73:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 4px;
+  width: 3px;
 }
 .snow.s73:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 9px;
   position: absolute;
-  width: 4px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2638,35 +2638,35 @@
 }
 
 .snow.s74 {
-  height: 9px;
-  left: 96vw;
-  opacity: 0.7;
-  width: 3px;
-  animation: letItSnow 11.5s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
-  -webkit-animation: letItSnow 11.5s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
-  -moz-animation: letItSnow 11.5s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
-  -ms-animation: letItSnow 11.5s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
-  -o-animation: letItSnow 11.5s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  height: 6px;
+  left: 87vw;
+  opacity: 0.2;
+  width: 2px;
+  animation: letItSnow 12.1666666667s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
+  -webkit-animation: letItSnow 12.1666666667s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
+  -moz-animation: letItSnow 12.1666666667s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
+  -ms-animation: letItSnow 12.1666666667s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
+  -o-animation: letItSnow 12.1666666667s 8.5s linear infinite, shakeIt 4s 8.5s linear infinite;
 }
 .snow.s74:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 2px;
 }
 .snow.s74:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 6px;
   position: absolute;
-  width: 3px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2674,35 +2674,35 @@
 }
 
 .snow.s75 {
-  height: 6px;
-  left: 58vw;
-  opacity: 0.3;
-  width: 2px;
-  animation: letItSnow 11.1666666667s 5s linear infinite, shakeIt 4s 5s linear infinite;
-  -webkit-animation: letItSnow 11.1666666667s 5s linear infinite, shakeIt 4s 5s linear infinite;
-  -moz-animation: letItSnow 11.1666666667s 5s linear infinite, shakeIt 4s 5s linear infinite;
-  -ms-animation: letItSnow 11.1666666667s 5s linear infinite, shakeIt 4s 5s linear infinite;
-  -o-animation: letItSnow 11.1666666667s 5s linear infinite, shakeIt 4s 5s linear infinite;
+  height: 9px;
+  left: 10vw;
+  opacity: 0.1;
+  width: 3px;
+  animation: letItSnow 15.3333333333s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
+  -webkit-animation: letItSnow 15.3333333333s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
+  -moz-animation: letItSnow 15.3333333333s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
+  -ms-animation: letItSnow 15.3333333333s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
+  -o-animation: letItSnow 15.3333333333s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
 }
 .snow.s75:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 3px;
 }
 .snow.s75:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 9px;
   position: absolute;
-  width: 2px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2710,35 +2710,35 @@
 }
 
 .snow.s76 {
-  height: 15px;
-  left: 63vw;
-  opacity: 0.1;
-  width: 5px;
-  animation: letItSnow 14.1666666667s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
-  -webkit-animation: letItSnow 14.1666666667s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
-  -moz-animation: letItSnow 14.1666666667s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
-  -ms-animation: letItSnow 14.1666666667s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
-  -o-animation: letItSnow 14.1666666667s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
+  height: 6px;
+  left: 61vw;
+  opacity: 0.2;
+  width: 2px;
+  animation: letItSnow 15.2s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
+  -webkit-animation: letItSnow 15.2s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
+  -moz-animation: letItSnow 15.2s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
+  -ms-animation: letItSnow 15.2s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
+  -o-animation: letItSnow 15.2s 9.3333333333s linear infinite, shakeIt 4s 9.3333333333s linear infinite;
 }
 .snow.s76:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 2px;
 }
 .snow.s76:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 6px;
   position: absolute;
-  width: 5px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2746,35 +2746,35 @@
 }
 
 .snow.s77 {
-  height: 6px;
-  left: 57vw;
-  opacity: 0.4;
-  width: 2px;
-  animation: letItSnow 13.3333333333s 5.25s linear infinite, shakeIt 4s 5.25s linear infinite;
-  -webkit-animation: letItSnow 13.3333333333s 5.25s linear infinite, shakeIt 4s 5.25s linear infinite;
-  -moz-animation: letItSnow 13.3333333333s 5.25s linear infinite, shakeIt 4s 5.25s linear infinite;
-  -ms-animation: letItSnow 13.3333333333s 5.25s linear infinite, shakeIt 4s 5.25s linear infinite;
-  -o-animation: letItSnow 13.3333333333s 5.25s linear infinite, shakeIt 4s 5.25s linear infinite;
+  height: 15px;
+  left: 20vw;
+  opacity: 0.1;
+  width: 5px;
+  animation: letItSnow 14.2s 3.25s linear infinite, shakeIt 4s 3.25s linear infinite;
+  -webkit-animation: letItSnow 14.2s 3.25s linear infinite, shakeIt 4s 3.25s linear infinite;
+  -moz-animation: letItSnow 14.2s 3.25s linear infinite, shakeIt 4s 3.25s linear infinite;
+  -ms-animation: letItSnow 14.2s 3.25s linear infinite, shakeIt 4s 3.25s linear infinite;
+  -o-animation: letItSnow 14.2s 3.25s linear infinite, shakeIt 4s 3.25s linear infinite;
 }
 .snow.s77:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 5px;
 }
 .snow.s77:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 15px;
   position: absolute;
-  width: 2px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2782,35 +2782,35 @@
 }
 
 .snow.s78 {
-  height: 15px;
-  left: 25vw;
-  opacity: 0.1;
-  width: 5px;
-  animation: letItSnow 15.1428571429s 12.5s linear infinite, shakeIt 4s 12.5s linear infinite;
-  -webkit-animation: letItSnow 15.1428571429s 12.5s linear infinite, shakeIt 4s 12.5s linear infinite;
-  -moz-animation: letItSnow 15.1428571429s 12.5s linear infinite, shakeIt 4s 12.5s linear infinite;
-  -ms-animation: letItSnow 15.1428571429s 12.5s linear infinite, shakeIt 4s 12.5s linear infinite;
-  -o-animation: letItSnow 15.1428571429s 12.5s linear infinite, shakeIt 4s 12.5s linear infinite;
+  height: 6px;
+  left: 39vw;
+  opacity: 0.6;
+  width: 2px;
+  animation: letItSnow 11.1428571429s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  -webkit-animation: letItSnow 11.1428571429s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  -moz-animation: letItSnow 11.1428571429s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  -ms-animation: letItSnow 11.1428571429s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  -o-animation: letItSnow 11.1428571429s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
 }
 .snow.s78:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 2px;
 }
 .snow.s78:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 6px;
   position: absolute;
-  width: 5px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2818,35 +2818,35 @@
 }
 
 .snow.s79 {
-  height: 9px;
-  left: 5vw;
-  opacity: 0.1;
-  width: 3px;
-  animation: letItSnow 11.5s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
-  -webkit-animation: letItSnow 11.5s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
-  -moz-animation: letItSnow 11.5s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
-  -ms-animation: letItSnow 11.5s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
-  -o-animation: letItSnow 11.5s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
+  height: 12px;
+  left: 97vw;
+  opacity: 0.5;
+  width: 4px;
+  animation: letItSnow 15.1666666667s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
+  -webkit-animation: letItSnow 15.1666666667s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
+  -moz-animation: letItSnow 15.1666666667s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
+  -ms-animation: letItSnow 15.1666666667s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
+  -o-animation: letItSnow 15.1666666667s 3.2s linear infinite, shakeIt 4s 3.2s linear infinite;
 }
 .snow.s79:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 12px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 4px;
 }
 .snow.s79:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 12px;
   position: absolute;
-  width: 3px;
+  width: 4px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2854,35 +2854,35 @@
 }
 
 .snow.s80 {
-  height: 12px;
-  left: 7vw;
-  opacity: 0.7;
-  width: 4px;
-  animation: letItSnow 12.25s 10.25s linear infinite, shakeIt 4s 10.25s linear infinite;
-  -webkit-animation: letItSnow 12.25s 10.25s linear infinite, shakeIt 4s 10.25s linear infinite;
-  -moz-animation: letItSnow 12.25s 10.25s linear infinite, shakeIt 4s 10.25s linear infinite;
-  -ms-animation: letItSnow 12.25s 10.25s linear infinite, shakeIt 4s 10.25s linear infinite;
-  -o-animation: letItSnow 12.25s 10.25s linear infinite, shakeIt 4s 10.25s linear infinite;
+  height: 15px;
+  left: 24vw;
+  opacity: 0.1;
+  width: 5px;
+  animation: letItSnow 11.1428571429s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -webkit-animation: letItSnow 11.1428571429s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -moz-animation: letItSnow 11.1428571429s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -ms-animation: letItSnow 11.1428571429s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -o-animation: letItSnow 11.1428571429s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
 }
 .snow.s80:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 4px;
+  width: 5px;
 }
 .snow.s80:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 15px;
   position: absolute;
-  width: 4px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2890,35 +2890,35 @@
 }
 
 .snow.s81 {
-  height: 15px;
-  left: 72vw;
-  opacity: 0.5;
-  width: 5px;
-  animation: letItSnow 11.2s 12s linear infinite, shakeIt 4s 12s linear infinite;
-  -webkit-animation: letItSnow 11.2s 12s linear infinite, shakeIt 4s 12s linear infinite;
-  -moz-animation: letItSnow 11.2s 12s linear infinite, shakeIt 4s 12s linear infinite;
-  -ms-animation: letItSnow 11.2s 12s linear infinite, shakeIt 4s 12s linear infinite;
-  -o-animation: letItSnow 11.2s 12s linear infinite, shakeIt 4s 12s linear infinite;
+  height: 12px;
+  left: 80vw;
+  opacity: 0.4;
+  width: 4px;
+  animation: letItSnow 14.3333333333s 5.25s linear infinite, shakeIt 4s 5.25s linear infinite;
+  -webkit-animation: letItSnow 14.3333333333s 5.25s linear infinite, shakeIt 4s 5.25s linear infinite;
+  -moz-animation: letItSnow 14.3333333333s 5.25s linear infinite, shakeIt 4s 5.25s linear infinite;
+  -ms-animation: letItSnow 14.3333333333s 5.25s linear infinite, shakeIt 4s 5.25s linear infinite;
+  -o-animation: letItSnow 14.3333333333s 5.25s linear infinite, shakeIt 4s 5.25s linear infinite;
 }
 .snow.s81:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 12px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 4px;
 }
 .snow.s81:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 12px;
   position: absolute;
-  width: 5px;
+  width: 4px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2927,14 +2927,14 @@
 
 .snow.s82 {
   height: 6px;
-  left: 40vw;
-  opacity: 0.1;
+  left: 63vw;
+  opacity: 0.2;
   width: 2px;
-  animation: letItSnow 12.2s 10.5s linear infinite, shakeIt 4s 10.5s linear infinite;
-  -webkit-animation: letItSnow 12.2s 10.5s linear infinite, shakeIt 4s 10.5s linear infinite;
-  -moz-animation: letItSnow 12.2s 10.5s linear infinite, shakeIt 4s 10.5s linear infinite;
-  -ms-animation: letItSnow 12.2s 10.5s linear infinite, shakeIt 4s 10.5s linear infinite;
-  -o-animation: letItSnow 12.2s 10.5s linear infinite, shakeIt 4s 10.5s linear infinite;
+  animation: letItSnow 12.1428571429s 7.2s linear infinite, shakeIt 4s 7.2s linear infinite;
+  -webkit-animation: letItSnow 12.1428571429s 7.2s linear infinite, shakeIt 4s 7.2s linear infinite;
+  -moz-animation: letItSnow 12.1428571429s 7.2s linear infinite, shakeIt 4s 7.2s linear infinite;
+  -ms-animation: letItSnow 12.1428571429s 7.2s linear infinite, shakeIt 4s 7.2s linear infinite;
+  -o-animation: letItSnow 12.1428571429s 7.2s linear infinite, shakeIt 4s 7.2s linear infinite;
 }
 .snow.s82:after {
   background-color: var(--white);
@@ -2962,35 +2962,35 @@
 }
 
 .snow.s83 {
-  height: 12px;
-  left: 13vw;
-  opacity: 0.6;
-  width: 4px;
-  animation: letItSnow 13.3333333333s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
-  -webkit-animation: letItSnow 13.3333333333s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
-  -moz-animation: letItSnow 13.3333333333s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
-  -ms-animation: letItSnow 13.3333333333s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
-  -o-animation: letItSnow 13.3333333333s 1.2s linear infinite, shakeIt 4s 1.2s linear infinite;
+  height: 6px;
+  left: 9vw;
+  opacity: 0.7;
+  width: 2px;
+  animation: letItSnow 14.1666666667s 10.25s linear infinite, shakeIt 4s 10.25s linear infinite;
+  -webkit-animation: letItSnow 14.1666666667s 10.25s linear infinite, shakeIt 4s 10.25s linear infinite;
+  -moz-animation: letItSnow 14.1666666667s 10.25s linear infinite, shakeIt 4s 10.25s linear infinite;
+  -ms-animation: letItSnow 14.1666666667s 10.25s linear infinite, shakeIt 4s 10.25s linear infinite;
+  -o-animation: letItSnow 14.1666666667s 10.25s linear infinite, shakeIt 4s 10.25s linear infinite;
 }
 .snow.s83:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 4px;
+  width: 2px;
 }
 .snow.s83:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 6px;
   position: absolute;
-  width: 4px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -2999,14 +2999,14 @@
 
 .snow.s84 {
   height: 15px;
-  left: 40vw;
+  left: 68vw;
   opacity: 0.3;
   width: 5px;
-  animation: letItSnow 15s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
-  -webkit-animation: letItSnow 15s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
-  -moz-animation: letItSnow 15s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
-  -ms-animation: letItSnow 15s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
-  -o-animation: letItSnow 15s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
+  animation: letItSnow 15.25s 2.25s linear infinite, shakeIt 4s 2.25s linear infinite;
+  -webkit-animation: letItSnow 15.25s 2.25s linear infinite, shakeIt 4s 2.25s linear infinite;
+  -moz-animation: letItSnow 15.25s 2.25s linear infinite, shakeIt 4s 2.25s linear infinite;
+  -ms-animation: letItSnow 15.25s 2.25s linear infinite, shakeIt 4s 2.25s linear infinite;
+  -o-animation: letItSnow 15.25s 2.25s linear infinite, shakeIt 4s 2.25s linear infinite;
 }
 .snow.s84:after {
   background-color: var(--white);
@@ -3034,35 +3034,35 @@
 }
 
 .snow.s85 {
-  height: 15px;
-  left: 14vw;
-  opacity: 0.4;
-  width: 5px;
-  animation: letItSnow 15.5s 5s linear infinite, shakeIt 4s 5s linear infinite;
-  -webkit-animation: letItSnow 15.5s 5s linear infinite, shakeIt 4s 5s linear infinite;
-  -moz-animation: letItSnow 15.5s 5s linear infinite, shakeIt 4s 5s linear infinite;
-  -ms-animation: letItSnow 15.5s 5s linear infinite, shakeIt 4s 5s linear infinite;
-  -o-animation: letItSnow 15.5s 5s linear infinite, shakeIt 4s 5s linear infinite;
+  height: 12px;
+  left: 27vw;
+  opacity: 0.5;
+  width: 4px;
+  animation: letItSnow 14.5s 2.5s linear infinite, shakeIt 4s 2.5s linear infinite;
+  -webkit-animation: letItSnow 14.5s 2.5s linear infinite, shakeIt 4s 2.5s linear infinite;
+  -moz-animation: letItSnow 14.5s 2.5s linear infinite, shakeIt 4s 2.5s linear infinite;
+  -ms-animation: letItSnow 14.5s 2.5s linear infinite, shakeIt 4s 2.5s linear infinite;
+  -o-animation: letItSnow 14.5s 2.5s linear infinite, shakeIt 4s 2.5s linear infinite;
 }
 .snow.s85:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 12px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 4px;
 }
 .snow.s85:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 12px;
   position: absolute;
-  width: 5px;
+  width: 4px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -3070,35 +3070,35 @@
 }
 
 .snow.s86 {
-  height: 9px;
-  left: 39vw;
-  opacity: 0.1;
-  width: 3px;
-  animation: letItSnow 14.1666666667s 9s linear infinite, shakeIt 4s 9s linear infinite;
-  -webkit-animation: letItSnow 14.1666666667s 9s linear infinite, shakeIt 4s 9s linear infinite;
-  -moz-animation: letItSnow 14.1666666667s 9s linear infinite, shakeIt 4s 9s linear infinite;
-  -ms-animation: letItSnow 14.1666666667s 9s linear infinite, shakeIt 4s 9s linear infinite;
-  -o-animation: letItSnow 14.1666666667s 9s linear infinite, shakeIt 4s 9s linear infinite;
+  height: 15px;
+  left: 16vw;
+  opacity: 0.7;
+  width: 5px;
+  animation: letItSnow 15.5s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  -webkit-animation: letItSnow 15.5s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  -moz-animation: letItSnow 15.5s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  -ms-animation: letItSnow 15.5s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  -o-animation: letItSnow 15.5s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
 }
 .snow.s86:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 5px;
 }
 .snow.s86:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 15px;
   position: absolute;
-  width: 3px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -3106,35 +3106,35 @@
 }
 
 .snow.s87 {
-  height: 6px;
-  left: 66vw;
-  opacity: 0.4;
-  width: 2px;
-  animation: letItSnow 11.1428571429s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -webkit-animation: letItSnow 11.1428571429s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -moz-animation: letItSnow 11.1428571429s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -ms-animation: letItSnow 11.1428571429s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -o-animation: letItSnow 11.1428571429s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  height: 9px;
+  left: 60vw;
+  opacity: 0.5;
+  width: 3px;
+  animation: letItSnow 13.1666666667s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
+  -webkit-animation: letItSnow 13.1666666667s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
+  -moz-animation: letItSnow 13.1666666667s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
+  -ms-animation: letItSnow 13.1666666667s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
+  -o-animation: letItSnow 13.1666666667s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
 }
 .snow.s87:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 3px;
 }
 .snow.s87:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 9px;
   position: absolute;
-  width: 2px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -3143,14 +3143,14 @@
 
 .snow.s88 {
   height: 12px;
-  left: 84vw;
-  opacity: 0.6;
+  left: 91vw;
+  opacity: 0.3;
   width: 4px;
-  animation: letItSnow 14.5s 1.5s linear infinite, shakeIt 4s 1.5s linear infinite;
-  -webkit-animation: letItSnow 14.5s 1.5s linear infinite, shakeIt 4s 1.5s linear infinite;
-  -moz-animation: letItSnow 14.5s 1.5s linear infinite, shakeIt 4s 1.5s linear infinite;
-  -ms-animation: letItSnow 14.5s 1.5s linear infinite, shakeIt 4s 1.5s linear infinite;
-  -o-animation: letItSnow 14.5s 1.5s linear infinite, shakeIt 4s 1.5s linear infinite;
+  animation: letItSnow 12.3333333333s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  -webkit-animation: letItSnow 12.3333333333s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  -moz-animation: letItSnow 12.3333333333s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  -ms-animation: letItSnow 12.3333333333s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  -o-animation: letItSnow 12.3333333333s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
 }
 .snow.s88:after {
   background-color: var(--white);
@@ -3179,14 +3179,14 @@
 
 .snow.s89 {
   height: 6px;
-  left: 19vw;
-  opacity: 0.4;
+  left: 96vw;
+  opacity: 0.2;
   width: 2px;
-  animation: letItSnow 14.1428571429s 11.2s linear infinite, shakeIt 4s 11.2s linear infinite;
-  -webkit-animation: letItSnow 14.1428571429s 11.2s linear infinite, shakeIt 4s 11.2s linear infinite;
-  -moz-animation: letItSnow 14.1428571429s 11.2s linear infinite, shakeIt 4s 11.2s linear infinite;
-  -ms-animation: letItSnow 14.1428571429s 11.2s linear infinite, shakeIt 4s 11.2s linear infinite;
-  -o-animation: letItSnow 14.1428571429s 11.2s linear infinite, shakeIt 4s 11.2s linear infinite;
+  animation: letItSnow 11.5s 6.2s linear infinite, shakeIt 4s 6.2s linear infinite;
+  -webkit-animation: letItSnow 11.5s 6.2s linear infinite, shakeIt 4s 6.2s linear infinite;
+  -moz-animation: letItSnow 11.5s 6.2s linear infinite, shakeIt 4s 6.2s linear infinite;
+  -ms-animation: letItSnow 11.5s 6.2s linear infinite, shakeIt 4s 6.2s linear infinite;
+  -o-animation: letItSnow 11.5s 6.2s linear infinite, shakeIt 4s 6.2s linear infinite;
 }
 .snow.s89:after {
   background-color: var(--white);
@@ -3214,35 +3214,35 @@
 }
 
 .snow.s90 {
-  height: 6px;
-  left: 78vw;
-  opacity: 0.6;
-  width: 2px;
-  animation: letItSnow 14.5s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -webkit-animation: letItSnow 14.5s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -moz-animation: letItSnow 14.5s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -ms-animation: letItSnow 14.5s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -o-animation: letItSnow 14.5s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  height: 12px;
+  left: 22vw;
+  opacity: 0.5;
+  width: 4px;
+  animation: letItSnow 15.3333333333s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -webkit-animation: letItSnow 15.3333333333s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -moz-animation: letItSnow 15.3333333333s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -ms-animation: letItSnow 15.3333333333s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  -o-animation: letItSnow 15.3333333333s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
 }
 .snow.s90:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 12px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 4px;
 }
 .snow.s90:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 12px;
   position: absolute;
-  width: 2px;
+  width: 4px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -3251,14 +3251,14 @@
 
 .snow.s91 {
   height: 15px;
-  left: 60vw;
+  left: 59vw;
   opacity: 0.4;
   width: 5px;
-  animation: letItSnow 13.5s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -webkit-animation: letItSnow 13.5s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -moz-animation: letItSnow 13.5s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -ms-animation: letItSnow 13.5s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
-  -o-animation: letItSnow 13.5s 10.3333333333s linear infinite, shakeIt 4s 10.3333333333s linear infinite;
+  animation: letItSnow 11.25s 8.2s linear infinite, shakeIt 4s 8.2s linear infinite;
+  -webkit-animation: letItSnow 11.25s 8.2s linear infinite, shakeIt 4s 8.2s linear infinite;
+  -moz-animation: letItSnow 11.25s 8.2s linear infinite, shakeIt 4s 8.2s linear infinite;
+  -ms-animation: letItSnow 11.25s 8.2s linear infinite, shakeIt 4s 8.2s linear infinite;
+  -o-animation: letItSnow 11.25s 8.2s linear infinite, shakeIt 4s 8.2s linear infinite;
 }
 .snow.s91:after {
   background-color: var(--white);
@@ -3286,35 +3286,35 @@
 }
 
 .snow.s92 {
-  height: 12px;
-  left: 100vw;
+  height: 15px;
+  left: 66vw;
   opacity: 0.1;
-  width: 4px;
-  animation: letItSnow 12.1666666667s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
-  -webkit-animation: letItSnow 12.1666666667s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
-  -moz-animation: letItSnow 12.1666666667s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
-  -ms-animation: letItSnow 12.1666666667s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
-  -o-animation: letItSnow 12.1666666667s 2.2s linear infinite, shakeIt 4s 2.2s linear infinite;
+  width: 5px;
+  animation: letItSnow 14.3333333333s 9s linear infinite, shakeIt 4s 9s linear infinite;
+  -webkit-animation: letItSnow 14.3333333333s 9s linear infinite, shakeIt 4s 9s linear infinite;
+  -moz-animation: letItSnow 14.3333333333s 9s linear infinite, shakeIt 4s 9s linear infinite;
+  -ms-animation: letItSnow 14.3333333333s 9s linear infinite, shakeIt 4s 9s linear infinite;
+  -o-animation: letItSnow 14.3333333333s 9s linear infinite, shakeIt 4s 9s linear infinite;
 }
 .snow.s92:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 4px;
+  width: 5px;
 }
 .snow.s92:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 12px;
+  height: 15px;
   position: absolute;
-  width: 4px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -3322,35 +3322,35 @@
 }
 
 .snow.s93 {
-  height: 9px;
-  left: 6vw;
-  opacity: 0.5;
-  width: 3px;
-  animation: letItSnow 11.25s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
-  -webkit-animation: letItSnow 11.25s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
-  -moz-animation: letItSnow 11.25s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
-  -ms-animation: letItSnow 11.25s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
-  -o-animation: letItSnow 11.25s 5.2s linear infinite, shakeIt 4s 5.2s linear infinite;
+  height: 15px;
+  left: 63vw;
+  opacity: 0.7;
+  width: 5px;
+  animation: letItSnow 14.1428571429s 1.5s linear infinite, shakeIt 4s 1.5s linear infinite;
+  -webkit-animation: letItSnow 14.1428571429s 1.5s linear infinite, shakeIt 4s 1.5s linear infinite;
+  -moz-animation: letItSnow 14.1428571429s 1.5s linear infinite, shakeIt 4s 1.5s linear infinite;
+  -ms-animation: letItSnow 14.1428571429s 1.5s linear infinite, shakeIt 4s 1.5s linear infinite;
+  -o-animation: letItSnow 14.1428571429s 1.5s linear infinite, shakeIt 4s 1.5s linear infinite;
 }
 .snow.s93:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 5px;
 }
 .snow.s93:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 15px;
   position: absolute;
-  width: 3px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -3358,35 +3358,35 @@
 }
 
 .snow.s94 {
-  height: 9px;
-  left: 74vw;
-  opacity: 0.1;
-  width: 3px;
-  animation: letItSnow 11.2s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
-  -webkit-animation: letItSnow 11.2s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
-  -moz-animation: letItSnow 11.2s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
-  -ms-animation: letItSnow 11.2s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
-  -o-animation: letItSnow 11.2s 4.2s linear infinite, shakeIt 4s 4.2s linear infinite;
+  height: 12px;
+  left: 69vw;
+  opacity: 0.7;
+  width: 4px;
+  animation: letItSnow 15.5s 13s linear infinite, shakeIt 4s 13s linear infinite;
+  -webkit-animation: letItSnow 15.5s 13s linear infinite, shakeIt 4s 13s linear infinite;
+  -moz-animation: letItSnow 15.5s 13s linear infinite, shakeIt 4s 13s linear infinite;
+  -ms-animation: letItSnow 15.5s 13s linear infinite, shakeIt 4s 13s linear infinite;
+  -o-animation: letItSnow 15.5s 13s linear infinite, shakeIt 4s 13s linear infinite;
 }
 .snow.s94:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 12px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 4px;
 }
 .snow.s94:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 12px;
   position: absolute;
-  width: 3px;
+  width: 4px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -3394,35 +3394,35 @@
 }
 
 .snow.s95 {
-  height: 9px;
-  left: 75vw;
-  opacity: 0.5;
-  width: 3px;
-  animation: letItSnow 14.2s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -webkit-animation: letItSnow 14.2s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -moz-animation: letItSnow 14.2s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -ms-animation: letItSnow 14.2s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -o-animation: letItSnow 14.2s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  height: 6px;
+  left: 88vw;
+  opacity: 0.6;
+  width: 2px;
+  animation: letItSnow 13.1428571429s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
+  -webkit-animation: letItSnow 13.1428571429s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
+  -moz-animation: letItSnow 13.1428571429s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
+  -ms-animation: letItSnow 13.1428571429s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
+  -o-animation: letItSnow 13.1428571429s 4.25s linear infinite, shakeIt 4s 4.25s linear infinite;
 }
 .snow.s95:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 6px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 2px;
 }
 .snow.s95:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 6px;
   position: absolute;
-  width: 3px;
+  width: 2px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -3430,35 +3430,35 @@
 }
 
 .snow.s96 {
-  height: 9px;
-  left: 76vw;
-  opacity: 0.1;
-  width: 3px;
-  animation: letItSnow 11.1666666667s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
-  -webkit-animation: letItSnow 11.1666666667s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
-  -moz-animation: letItSnow 11.1666666667s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
-  -ms-animation: letItSnow 11.1666666667s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
-  -o-animation: letItSnow 11.1666666667s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
+  height: 15px;
+  left: 68vw;
+  opacity: 0.3;
+  width: 5px;
+  animation: letItSnow 14.25s 12.5s linear infinite, shakeIt 4s 12.5s linear infinite;
+  -webkit-animation: letItSnow 14.25s 12.5s linear infinite, shakeIt 4s 12.5s linear infinite;
+  -moz-animation: letItSnow 14.25s 12.5s linear infinite, shakeIt 4s 12.5s linear infinite;
+  -ms-animation: letItSnow 14.25s 12.5s linear infinite, shakeIt 4s 12.5s linear infinite;
+  -o-animation: letItSnow 14.25s 12.5s linear infinite, shakeIt 4s 12.5s linear infinite;
 }
 .snow.s96:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 15px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 3px;
+  width: 5px;
 }
 .snow.s96:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 9px;
+  height: 15px;
   position: absolute;
-  width: 3px;
+  width: 5px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -3467,14 +3467,14 @@
 
 .snow.s97 {
   height: 12px;
-  left: 87vw;
-  opacity: 0.2;
+  left: 30vw;
+  opacity: 0.3;
   width: 4px;
-  animation: letItSnow 14s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
-  -webkit-animation: letItSnow 14s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
-  -moz-animation: letItSnow 14s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
-  -ms-animation: letItSnow 14s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
-  -o-animation: letItSnow 14s 7.3333333333s linear infinite, shakeIt 4s 7.3333333333s linear infinite;
+  animation: letItSnow 15.1428571429s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
+  -webkit-animation: letItSnow 15.1428571429s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
+  -moz-animation: letItSnow 15.1428571429s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
+  -ms-animation: letItSnow 15.1428571429s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
+  -o-animation: letItSnow 15.1428571429s 5.3333333333s linear infinite, shakeIt 4s 5.3333333333s linear infinite;
 }
 .snow.s97:after {
   background-color: var(--white);
@@ -3502,35 +3502,35 @@
 }
 
 .snow.s98 {
-  height: 15px;
-  left: 42vw;
-  opacity: 0.6;
-  width: 5px;
-  animation: letItSnow 11.2s 6.2s linear infinite, shakeIt 4s 6.2s linear infinite;
-  -webkit-animation: letItSnow 11.2s 6.2s linear infinite, shakeIt 4s 6.2s linear infinite;
-  -moz-animation: letItSnow 11.2s 6.2s linear infinite, shakeIt 4s 6.2s linear infinite;
-  -ms-animation: letItSnow 11.2s 6.2s linear infinite, shakeIt 4s 6.2s linear infinite;
-  -o-animation: letItSnow 11.2s 6.2s linear infinite, shakeIt 4s 6.2s linear infinite;
+  height: 9px;
+  left: 7vw;
+  opacity: 0.2;
+  width: 3px;
+  animation: letItSnow 11.1666666667s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
+  -webkit-animation: letItSnow 11.1666666667s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
+  -moz-animation: letItSnow 11.1666666667s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
+  -ms-animation: letItSnow 11.1666666667s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
+  -o-animation: letItSnow 11.1666666667s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
 }
 .snow.s98:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 3px;
 }
 .snow.s98:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 9px;
   position: absolute;
-  width: 5px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -3538,35 +3538,35 @@
 }
 
 .snow.s99 {
-  height: 6px;
-  left: 89vw;
-  opacity: 0.2;
-  width: 2px;
-  animation: letItSnow 15.25s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -webkit-animation: letItSnow 15.25s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -moz-animation: letItSnow 15.25s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -ms-animation: letItSnow 15.25s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
-  -o-animation: letItSnow 15.25s 12.25s linear infinite, shakeIt 4s 12.25s linear infinite;
+  height: 9px;
+  left: 6vw;
+  opacity: 0.7;
+  width: 3px;
+  animation: letItSnow 15.5s 6.5s linear infinite, shakeIt 4s 6.5s linear infinite;
+  -webkit-animation: letItSnow 15.5s 6.5s linear infinite, shakeIt 4s 6.5s linear infinite;
+  -moz-animation: letItSnow 15.5s 6.5s linear infinite, shakeIt 4s 6.5s linear infinite;
+  -ms-animation: letItSnow 15.5s 6.5s linear infinite, shakeIt 4s 6.5s linear infinite;
+  -o-animation: letItSnow 15.5s 6.5s linear infinite, shakeIt 4s 6.5s linear infinite;
 }
 .snow.s99:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 2px;
+  width: 3px;
 }
 .snow.s99:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 6px;
+  height: 9px;
   position: absolute;
-  width: 2px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -3574,35 +3574,35 @@
 }
 
 .snow.s100 {
-  height: 15px;
-  left: 11vw;
+  height: 9px;
+  left: 25vw;
   opacity: 0.5;
-  width: 5px;
-  animation: letItSnow 12.5s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
-  -webkit-animation: letItSnow 12.5s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
-  -moz-animation: letItSnow 12.5s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
-  -ms-animation: letItSnow 12.5s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
-  -o-animation: letItSnow 12.5s 5.5s linear infinite, shakeIt 4s 5.5s linear infinite;
+  width: 3px;
+  animation: letItSnow 12.1428571429s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
+  -webkit-animation: letItSnow 12.1428571429s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
+  -moz-animation: letItSnow 12.1428571429s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
+  -ms-animation: letItSnow 12.1428571429s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
+  -o-animation: letItSnow 12.1428571429s 1.25s linear infinite, shakeIt 4s 1.25s linear infinite;
 }
 .snow.s100:after {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 9px;
   position: absolute;
   transform: rotate(60deg);
   -webkit-transform: rotate(60deg);
   -moz-transform: rotate(60deg);
   -ms-transform: rotate(60deg);
-  width: 5px;
+  width: 3px;
 }
 .snow.s100:before {
   background-color: var(--white);
   border-radius: 100%;
   content: "";
-  height: 15px;
+  height: 9px;
   position: absolute;
-  width: 5px;
+  width: 3px;
   transform: rotate(-60deg);
   -webkit-transform: rotate(-60deg);
   -moz-transform: rotate(-60deg);
@@ -3755,13 +3755,8 @@ p, .text {
 }
 
 .espace-lg {
-  position: relative;
   margin-top: 50px;
   margin-bottom: 50px;
-  color: var(--font-dark);
-}
-.espace-lg.form-inline {
-  position: relative;
 }
 
 a.rss-feed:hover {
@@ -3836,76 +3831,76 @@ a.day-row:hover {
   background-repeat: no-repeat;
 }
 .day-row.active.day-color-1.day-1, .day-row.active.day-color-2.day-1, .day-row.active.day-color-3.day-1, .day-row.active.day-color-4.day-1 {
-  background-image: url(../../assets/img/mice_small/1.png);
+  background-image: url(../../assets/img/pingus/1.png);
 }
 .day-row.active.day-color-1.day-2, .day-row.active.day-color-2.day-2, .day-row.active.day-color-3.day-2, .day-row.active.day-color-4.day-2 {
-  background-image: url(../../assets/img/mice_small/2.png);
+  background-image: url(../../assets/img/pingus/2.png);
 }
 .day-row.active.day-color-1.day-3, .day-row.active.day-color-2.day-3, .day-row.active.day-color-3.day-3, .day-row.active.day-color-4.day-3 {
-  background-image: url(../../assets/img/mice_small/3.png);
+  background-image: url(../../assets/img/pingus/3.png);
 }
 .day-row.active.day-color-1.day-4, .day-row.active.day-color-2.day-4, .day-row.active.day-color-3.day-4, .day-row.active.day-color-4.day-4 {
-  background-image: url(../../assets/img/mice_small/4.png);
+  background-image: url(../../assets/img/pingus/4.png);
 }
 .day-row.active.day-color-1.day-5, .day-row.active.day-color-2.day-5, .day-row.active.day-color-3.day-5, .day-row.active.day-color-4.day-5 {
-  background-image: url(../../assets/img/mice_small/5.png);
+  background-image: url(../../assets/img/pingus/5.png);
 }
 .day-row.active.day-color-1.day-6, .day-row.active.day-color-2.day-6, .day-row.active.day-color-3.day-6, .day-row.active.day-color-4.day-6 {
-  background-image: url(../../assets/img/mice_small/6.png);
+  background-image: url(../../assets/img/pingus/6.png);
 }
 .day-row.active.day-color-1.day-7, .day-row.active.day-color-2.day-7, .day-row.active.day-color-3.day-7, .day-row.active.day-color-4.day-7 {
-  background-image: url(../../assets/img/mice_small/7.png);
+  background-image: url(../../assets/img/pingus/7.png);
 }
 .day-row.active.day-color-1.day-8, .day-row.active.day-color-2.day-8, .day-row.active.day-color-3.day-8, .day-row.active.day-color-4.day-8 {
-  background-image: url(../../assets/img/mice_small/8.png);
+  background-image: url(../../assets/img/pingus/8.png);
 }
 .day-row.active.day-color-1.day-9, .day-row.active.day-color-2.day-9, .day-row.active.day-color-3.day-9, .day-row.active.day-color-4.day-9 {
-  background-image: url(../../assets/img/mice_small/9.png);
+  background-image: url(../../assets/img/pingus/9.png);
 }
 .day-row.active.day-color-1.day-10, .day-row.active.day-color-2.day-10, .day-row.active.day-color-3.day-10, .day-row.active.day-color-4.day-10 {
-  background-image: url(../../assets/img/mice_small/10.png);
+  background-image: url(../../assets/img/pingus/10.png);
 }
 .day-row.active.day-color-1.day-11, .day-row.active.day-color-2.day-11, .day-row.active.day-color-3.day-11, .day-row.active.day-color-4.day-11 {
-  background-image: url(../../assets/img/mice_small/11.png);
+  background-image: url(../../assets/img/pingus/11.png);
 }
 .day-row.active.day-color-1.day-12, .day-row.active.day-color-2.day-12, .day-row.active.day-color-3.day-12, .day-row.active.day-color-4.day-12 {
-  background-image: url(../../assets/img/mice_small/12.png);
+  background-image: url(../../assets/img/pingus/12.png);
 }
 .day-row.active.day-color-1.day-13, .day-row.active.day-color-2.day-13, .day-row.active.day-color-3.day-13, .day-row.active.day-color-4.day-13 {
-  background-image: url(../../assets/img/mice_small/13.png);
+  background-image: url(../../assets/img/pingus/13.png);
 }
 .day-row.active.day-color-1.day-14, .day-row.active.day-color-2.day-14, .day-row.active.day-color-3.day-14, .day-row.active.day-color-4.day-14 {
-  background-image: url(../../assets/img/mice_small/14.png);
+  background-image: url(../../assets/img/pingus/14.png);
 }
 .day-row.active.day-color-1.day-15, .day-row.active.day-color-2.day-15, .day-row.active.day-color-3.day-15, .day-row.active.day-color-4.day-15 {
-  background-image: url(../../assets/img/mice_small/15.png);
+  background-image: url(../../assets/img/pingus/15.png);
 }
 .day-row.active.day-color-1.day-16, .day-row.active.day-color-2.day-16, .day-row.active.day-color-3.day-16, .day-row.active.day-color-4.day-16 {
-  background-image: url(../../assets/img/mice_small/16.png);
+  background-image: url(../../assets/img/pingus/16.png);
 }
 .day-row.active.day-color-1.day-17, .day-row.active.day-color-2.day-17, .day-row.active.day-color-3.day-17, .day-row.active.day-color-4.day-17 {
-  background-image: url(../../assets/img/mice_small/17.png);
+  background-image: url(../../assets/img/pingus/17.png);
 }
 .day-row.active.day-color-1.day-18, .day-row.active.day-color-2.day-18, .day-row.active.day-color-3.day-18, .day-row.active.day-color-4.day-18 {
-  background-image: url(../../assets/img/mice_small/18.png);
+  background-image: url(../../assets/img/pingus/18.png);
 }
 .day-row.active.day-color-1.day-19, .day-row.active.day-color-2.day-19, .day-row.active.day-color-3.day-19, .day-row.active.day-color-4.day-19 {
-  background-image: url(../../assets/img/mice_small/19.png);
+  background-image: url(../../assets/img/pingus/19.png);
 }
 .day-row.active.day-color-1.day-20, .day-row.active.day-color-2.day-20, .day-row.active.day-color-3.day-20, .day-row.active.day-color-4.day-20 {
-  background-image: url(../../assets/img/mice_small/20.png);
+  background-image: url(../../assets/img/pingus/20.png);
 }
 .day-row.active.day-color-1.day-21, .day-row.active.day-color-2.day-21, .day-row.active.day-color-3.day-21, .day-row.active.day-color-4.day-21 {
-  background-image: url(../../assets/img/mice_small/21.png);
+  background-image: url(../../assets/img/pingus/21.png);
 }
 .day-row.active.day-color-1.day-22, .day-row.active.day-color-2.day-22, .day-row.active.day-color-3.day-22, .day-row.active.day-color-4.day-22 {
-  background-image: url(../../assets/img/mice_small/22.png);
+  background-image: url(../../assets/img/pingus/22.png);
 }
 .day-row.active.day-color-1.day-23, .day-row.active.day-color-2.day-23, .day-row.active.day-color-3.day-23, .day-row.active.day-color-4.day-23 {
-  background-image: url(../../assets/img/mice_small/23.png);
+  background-image: url(../../assets/img/pingus/23.png);
 }
 .day-row.active.day-color-1.day-24, .day-row.active.day-color-2.day-24, .day-row.active.day-color-3.day-24, .day-row.active.day-color-4.day-24 {
-  background-image: url(../../assets/img/mice_small/24.png);
+  background-image: url(../../assets/img/pingus/24.png);
 }
 .day-row.active.day-color-1 span, .day-row.active.day-color-2 span, .day-row.active.day-color-3 span, .day-row.active.day-color-4 span {
   color: #fff;
@@ -3931,6 +3926,20 @@ a.day-row:hover {
 .day .day-row {
   float: left;
   margin-bottom: 20px;
+}
+.day .day-9 li {
+  display: flex;
+  padding-bottom: 15px;
+}
+.day .day-9 .code {
+  display: flex;
+  justify-content: space-around;
+  margin-right: 20px;
+}
+.day .day-9 .code div {
+  padding: 0 5px;
+  border: 1px solid lavender;
+  margin-right: 10px;
 }
 .day img {
   margin: 15px auto 5px;
